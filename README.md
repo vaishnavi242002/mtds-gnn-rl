@@ -40,7 +40,8 @@ mtds-gnn-rl/
 │   ├── seed123.pt              #   independent policy (seed 123) — 0.9409
 │   └── seed0_no_shaping.pt     #   reward-shaping ablation (λ = 0) — 0.9445
 
-├── results/                         # Experimental results and raw outputs
+├── results/                          # Experimental results and raw output
+    ├── main_seed0_equaltime_ils15/  # Main benchmark with 15-second ILS budget                          
 │   ├── main_seed0/                  # Main benchmark results using training seed 0
 │   ├── main_seed42/                 # Main benchmark results using training seed 42
 │   ├── main_seed123/                # Main benchmark results using training seed 123
@@ -56,7 +57,7 @@ mtds-gnn-rl/
 │       ├── seed123/
 │       ├── seed0_no_shaping/
 │       └── seed42_retrain/
-                    # raw outputs of every run reported in the paper (see below)
+                    # raw outputs of every run reported in the paper 
 analysis/
 ├── ablation_decoding.py
 ├── analyse.py
