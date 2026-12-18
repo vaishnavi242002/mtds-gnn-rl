@@ -1,0 +1,413 @@
+[     0.3s][INFO ] 
+[     0.3s][INFO ] ==============================================================================
+[     0.3s][INFO ]   MTDS-Solve : Minimum Total Dominating Set
+[     0.3s][INFO ] ==============================================================================
+[     0.3s][INFO ] python 3.12.13 | numpy 2.0.2 | scipy ? | torch 2.10.0+cu128
+[     0.3s][INFO ] solvers: CP-SAT=True  HiGHS-MILP=True  CBC=True | networkx=True | pandas=True
+[     0.3s][INFO ] 2 GPU(s): Tesla T4, Tesla T4 | mode=actor_learner | learner=cuda:0 actor=cuda:1
+[     0.3s][INFO ] profile=paper  outdir=/kaggle/working/out
+[     7.4s][INFO ] 
+[     7.4s][INFO ] ==============================================================================
+[     7.4s][INFO ]   TRAINING  (budget 150 min)  |  2 GPU(s): Tesla T4, Tesla T4 | mode=actor_learner | learner=cuda:0 actor=cuda:1
+[     7.4s][INFO ] ==============================================================================
+[     7.4s][INFO ] config: {"hidden": 128, "layers": 4, "lr": 0.0003, "batch_graphs": 24, "learn_batch": 48, "gamma": 1.0, "nstep": 3, "shaping": 1.0, "buffer": 60000, "per_alpha": 0.6, "per_beta0": 0.4, "eps_start": 1.0, "eps_end": 0.05, "eps_frac": 0.55, "tau": 0.01, "grad_clip": 10.0, "updates_per_round": 48, "warmup_transitions": 3000, "minutes": 150.0, "max_rounds": 100000, "n_min": 40, "n_max": 320, "curriculum_frac": 0.6, "families": ["er", "ba", "ws", "rgg", "plc", "grid"], "val_every": 25, "val_graphs": 16, "val_n": 150, "seed": 0, "multi_gpu": "actor_learner", "dropout": 0.0}
+[     7.4s][INFO ] network: 4 MP layers, hidden 128, 858,242 parameters
+[    35.2s][INFO ] round    25 | eps 0.995 | loss 0.02995 | Q +0.178 | buffer   8751 | val |D|/|D_greedy| 1.0116 (|D|=64.9)  <-- best
+[    70.7s][INFO ] round    50 | eps 0.988 | loss 0.01436 | Q +0.270 | buffer  17677 | val |D|/|D_greedy| 1.0177 (|D|=64.1)
+[   106.2s][INFO ] round    75 | eps 0.982 | loss 0.00336 | Q +0.221 | buffer  26749 | val |D|/|D_greedy| 1.0007 (|D|=62.9)  <-- best
+[   141.3s][INFO ] round   100 | eps 0.975 | loss 0.00268 | Q +0.215 | buffer  35856 | val |D|/|D_greedy| 0.9973 (|D|=63.4)  <-- best
+[   176.3s][INFO ] round   125 | eps 0.968 | loss 0.00225 | Q +0.206 | buffer  44977 | val |D|/|D_greedy| 0.9847 (|D|=62.2)  <-- best
+[   211.8s][INFO ] round   150 | eps 0.961 | loss 0.00199 | Q +0.224 | buffer  54438 | val |D|/|D_greedy| 0.9964 (|D|=63.0)
+[   246.7s][INFO ] round   175 | eps 0.955 | loss 0.00191 | Q +0.203 | buffer  60000 | val |D|/|D_greedy| 1.0154 (|D|=64.9)
+[   282.1s][INFO ] round   200 | eps 0.948 | loss 0.00183 | Q +0.220 | buffer  60000 | val |D|/|D_greedy| 0.9887 (|D|=63.2)
+[   318.3s][INFO ] round   225 | eps 0.941 | loss 0.00171 | Q +0.196 | buffer  60000 | val |D|/|D_greedy| 0.9807 (|D|=62.2)  <-- best
+[   354.3s][INFO ] round   250 | eps 0.934 | loss 0.00162 | Q +0.273 | buffer  60000 | val |D|/|D_greedy| 0.9808 (|D|=62.6)
+[   390.5s][INFO ] round   275 | eps 0.927 | loss 0.00152 | Q +0.225 | buffer  60000 | val |D|/|D_greedy| 0.9842 (|D|=62.2)
+[   425.9s][INFO ] round   300 | eps 0.920 | loss 0.00141 | Q +0.287 | buffer  60000 | val |D|/|D_greedy| 0.9765 (|D|=62.0)  <-- best
+[   463.1s][INFO ] round   325 | eps 0.913 | loss 0.00129 | Q +0.200 | buffer  60000 | val |D|/|D_greedy| 0.9619 (|D|=61.4)  <-- best
+[   500.0s][INFO ] round   350 | eps 0.906 | loss 0.00129 | Q +0.270 | buffer  60000 | val |D|/|D_greedy| 0.9826 (|D|=62.4)
+[   536.9s][INFO ] round   375 | eps 0.899 | loss 0.00126 | Q +0.224 | buffer  60000 | val |D|/|D_greedy| 0.9874 (|D|=62.5)
+[   573.9s][INFO ] round   400 | eps 0.892 | loss 0.00119 | Q +0.262 | buffer  60000 | val |D|/|D_greedy| 0.9782 (|D|=62.4)
+[   610.9s][INFO ] round   425 | eps 0.885 | loss 0.00116 | Q +0.314 | buffer  60000 | val |D|/|D_greedy| 0.9793 (|D|=62.2)
+[   648.9s][INFO ] round   450 | eps 0.877 | loss 0.00109 | Q +0.221 | buffer  60000 | val |D|/|D_greedy| 0.9985 (|D|=62.9)
+[   687.1s][INFO ] round   475 | eps 0.870 | loss 0.00106 | Q +0.266 | buffer  60000 | val |D|/|D_greedy| 0.9883 (|D|=62.6)
+[   725.5s][INFO ] round   500 | eps 0.863 | loss 0.00100 | Q +0.276 | buffer  60000 | val |D|/|D_greedy| 0.9953 (|D|=62.8)
+[   764.3s][INFO ] round   525 | eps 0.855 | loss 0.00094 | Q +0.315 | buffer  60000 | val |D|/|D_greedy| 0.9741 (|D|=62.1)
+[   803.2s][INFO ] round   550 | eps 0.848 | loss 0.00091 | Q +0.309 | buffer  60000 | val |D|/|D_greedy| 0.9623 (|D|=61.4)
+[   842.5s][INFO ] round   575 | eps 0.840 | loss 0.00090 | Q +0.247 | buffer  60000 | val |D|/|D_greedy| 0.9663 (|D|=62.2)
+[   883.2s][INFO ] round   600 | eps 0.833 | loss 0.00085 | Q +0.265 | buffer  60000 | val |D|/|D_greedy| 0.9780 (|D|=62.0)
+[   924.4s][INFO ] round   625 | eps 0.825 | loss 0.00081 | Q +0.249 | buffer  60000 | val |D|/|D_greedy| 0.9727 (|D|=61.7)
+[   966.2s][INFO ] round   650 | eps 0.817 | loss 0.00079 | Q +0.281 | buffer  60000 | val |D|/|D_greedy| 0.9756 (|D|=62.1)
+[  1007.7s][INFO ] round   675 | eps 0.809 | loss 0.00075 | Q +0.297 | buffer  60000 | val |D|/|D_greedy| 0.9680 (|D|=61.6)
+[  1050.3s][INFO ] round   700 | eps 0.801 | loss 0.00072 | Q +0.285 | buffer  60000 | val |D|/|D_greedy| 0.9660 (|D|=61.9)
+[  1093.4s][INFO ] round   725 | eps 0.792 | loss 0.00070 | Q +0.296 | buffer  60000 | val |D|/|D_greedy| 0.9753 (|D|=61.6)
+[  1136.9s][INFO ] round   750 | eps 0.784 | loss 0.00065 | Q +0.264 | buffer  60000 | val |D|/|D_greedy| 0.9568 (|D|=60.5)  <-- best
+[  1180.1s][INFO ] round   775 | eps 0.776 | loss 0.00061 | Q +0.219 | buffer  60000 | val |D|/|D_greedy| 0.9727 (|D|=62.3)
+[  1224.4s][INFO ] round   800 | eps 0.767 | loss 0.00058 | Q +0.266 | buffer  60000 | val |D|/|D_greedy| 0.9723 (|D|=61.8)
+[  1267.9s][INFO ] round   825 | eps 0.759 | loss 0.00057 | Q +0.273 | buffer  60000 | val |D|/|D_greedy| 0.9625 (|D|=61.2)
+[  1312.6s][INFO ] round   850 | eps 0.750 | loss 0.00055 | Q +0.259 | buffer  60000 | val |D|/|D_greedy| 0.9910 (|D|=62.2)
+[  1358.9s][INFO ] round   875 | eps 0.741 | loss 0.00053 | Q +0.275 | buffer  60000 | val |D|/|D_greedy| 0.9770 (|D|=61.7)
+[  1407.0s][INFO ] round   900 | eps 0.732 | loss 0.00052 | Q +0.272 | buffer  60000 | val |D|/|D_greedy| 0.9862 (|D|=62.4)
+[  1456.4s][INFO ] round   925 | eps 0.723 | loss 0.00050 | Q +0.269 | buffer  60000 | val |D|/|D_greedy| 0.9750 (|D|=62.1)
+[  1506.8s][INFO ] round   950 | eps 0.713 | loss 0.00047 | Q +0.283 | buffer  60000 | val |D|/|D_greedy| 0.9792 (|D|=62.0)
+[  1557.4s][INFO ] round   975 | eps 0.703 | loss 0.00046 | Q +0.284 | buffer  60000 | val |D|/|D_greedy| 0.9739 (|D|=62.0)
+[  1607.7s][INFO ] round  1000 | eps 0.694 | loss 0.00046 | Q +0.232 | buffer  60000 | val |D|/|D_greedy| 0.9693 (|D|=61.8)
+[  1659.1s][INFO ] round  1025 | eps 0.684 | loss 0.00044 | Q +0.322 | buffer  60000 | val |D|/|D_greedy| 0.9776 (|D|=62.2)
+[  1711.8s][INFO ] round  1050 | eps 0.674 | loss 0.00041 | Q +0.264 | buffer  60000 | val |D|/|D_greedy| 0.9642 (|D|=61.2)
+[  1765.8s][INFO ] round  1075 | eps 0.663 | loss 0.00040 | Q +0.283 | buffer  60000 | val |D|/|D_greedy| 0.9645 (|D|=60.9)
+[  1820.8s][INFO ] round  1100 | eps 0.653 | loss 0.00039 | Q +0.279 | buffer  60000 | val |D|/|D_greedy| 0.9686 (|D|=61.3)
+[  1876.2s][INFO ] round  1125 | eps 0.642 | loss 0.00037 | Q +0.228 | buffer  60000 | val |D|/|D_greedy| 0.9820 (|D|=61.8)
+[  1933.8s][INFO ] round  1150 | eps 0.631 | loss 0.00036 | Q +0.285 | buffer  60000 | val |D|/|D_greedy| 0.9578 (|D|=61.3)
+[  1992.4s][INFO ] round  1175 | eps 0.620 | loss 0.00035 | Q +0.307 | buffer  60000 | val |D|/|D_greedy| 0.9651 (|D|=61.0)
+[  2050.9s][INFO ] round  1200 | eps 0.609 | loss 0.00033 | Q +0.243 | buffer  60000 | val |D|/|D_greedy| 0.9649 (|D|=61.2)
+[  2111.7s][INFO ] round  1225 | eps 0.597 | loss 0.00032 | Q +0.311 | buffer  60000 | val |D|/|D_greedy| 0.9731 (|D|=61.8)
+[  2172.2s][INFO ] round  1250 | eps 0.585 | loss 0.00030 | Q +0.257 | buffer  60000 | val |D|/|D_greedy| 0.9787 (|D|=62.4)
+[  2233.6s][INFO ] round  1275 | eps 0.574 | loss 0.00028 | Q +0.264 | buffer  60000 | val |D|/|D_greedy| 0.9783 (|D|=63.1)
+[  2296.8s][INFO ] round  1300 | eps 0.561 | loss 0.00027 | Q +0.315 | buffer  60000 | val |D|/|D_greedy| 0.9654 (|D|=61.1)
+[  2360.7s][INFO ] round  1325 | eps 0.549 | loss 0.00026 | Q +0.258 | buffer  60000 | val |D|/|D_greedy| 0.9731 (|D|=62.0)
+[  2425.6s][INFO ] round  1350 | eps 0.537 | loss 0.00025 | Q +0.318 | buffer  60000 | val |D|/|D_greedy| 0.9798 (|D|=62.6)
+[  2490.9s][INFO ] round  1375 | eps 0.524 | loss 0.00024 | Q +0.301 | buffer  60000 | val |D|/|D_greedy| 0.9575 (|D|=61.0)
+[  2558.3s][INFO ] round  1400 | eps 0.511 | loss 0.00023 | Q +0.238 | buffer  60000 | val |D|/|D_greedy| 0.9769 (|D|=61.8)
+[  2625.5s][INFO ] round  1425 | eps 0.498 | loss 0.00022 | Q +0.278 | buffer  60000 | val |D|/|D_greedy| 0.9686 (|D|=61.7)
+[  2694.5s][INFO ] round  1450 | eps 0.485 | loss 0.00021 | Q +0.199 | buffer  60000 | val |D|/|D_greedy| 0.9745 (|D|=61.6)
+[  2763.8s][INFO ] round  1475 | eps 0.472 | loss 0.00020 | Q +0.228 | buffer  60000 | val |D|/|D_greedy| 0.9663 (|D|=61.7)
+[  2834.3s][INFO ] round  1500 | eps 0.458 | loss 0.00019 | Q +0.319 | buffer  60000 | val |D|/|D_greedy| 0.9683 (|D|=61.4)
+[  2905.5s][INFO ] round  1525 | eps 0.445 | loss 0.00018 | Q +0.263 | buffer  60000 | val |D|/|D_greedy| 1.0040 (|D|=63.5)
+[  2978.8s][INFO ] round  1550 | eps 0.431 | loss 0.00017 | Q +0.237 | buffer  60000 | val |D|/|D_greedy| 0.9736 (|D|=61.6)
+[  3053.9s][INFO ] round  1575 | eps 0.416 | loss 0.00016 | Q +0.255 | buffer  60000 | val |D|/|D_greedy| 0.9680 (|D|=61.8)
+[  3130.4s][INFO ] round  1600 | eps 0.402 | loss 0.00016 | Q +0.301 | buffer  60000 | val |D|/|D_greedy| 0.9632 (|D|=61.3)
+[  3207.0s][INFO ] round  1625 | eps 0.387 | loss 0.00014 | Q +0.320 | buffer  60000 | val |D|/|D_greedy| 0.9552 (|D|=61.2)  <-- best
+[  3286.6s][INFO ] round  1650 | eps 0.372 | loss 0.00014 | Q +0.271 | buffer  60000 | val |D|/|D_greedy| 0.9607 (|D|=61.2)
+[  3366.2s][INFO ] round  1675 | eps 0.356 | loss 0.00013 | Q +0.310 | buffer  60000 | val |D|/|D_greedy| 0.9658 (|D|=61.1)
+[  3447.7s][INFO ] round  1700 | eps 0.341 | loss 0.00012 | Q +0.348 | buffer  60000 | val |D|/|D_greedy| 0.9646 (|D|=61.6)
+[  3529.1s][INFO ] round  1725 | eps 0.325 | loss 0.00012 | Q +0.308 | buffer  60000 | val |D|/|D_greedy| 0.9572 (|D|=60.8)
+[  3613.1s][INFO ] round  1750 | eps 0.309 | loss 0.00011 | Q +0.287 | buffer  60000 | val |D|/|D_greedy| 0.9557 (|D|=60.8)
+[  3697.0s][INFO ] round  1775 | eps 0.293 | loss 0.00011 | Q +0.270 | buffer  60000 | val |D|/|D_greedy| 0.9549 (|D|=60.5)  <-- best
+[  3783.1s][INFO ] round  1800 | eps 0.276 | loss 0.00010 | Q +0.271 | buffer  60000 | val |D|/|D_greedy| 0.9779 (|D|=61.4)
+[  3870.8s][INFO ] round  1825 | eps 0.260 | loss 0.00010 | Q +0.241 | buffer  60000 | val |D|/|D_greedy| 0.9637 (|D|=60.9)
+[  3957.9s][INFO ] round  1850 | eps 0.243 | loss 0.00009 | Q +0.218 | buffer  60000 | val |D|/|D_greedy| 0.9555 (|D|=60.9)
+[  4046.4s][INFO ] round  1875 | eps 0.226 | loss 0.00008 | Q +0.318 | buffer  60000 | val |D|/|D_greedy| 0.9468 (|D|=60.4)  <-- best
+[  4137.5s][INFO ] round  1900 | eps 0.208 | loss 0.00008 | Q +0.301 | buffer  60000 | val |D|/|D_greedy| 0.9650 (|D|=61.5)
+[  4230.0s][INFO ] round  1925 | eps 0.191 | loss 0.00007 | Q +0.338 | buffer  60000 | val |D|/|D_greedy| 0.9511 (|D|=60.4)
+[  4324.9s][INFO ] round  1950 | eps 0.172 | loss 0.00007 | Q +0.313 | buffer  60000 | val |D|/|D_greedy| 0.9546 (|D|=60.8)
+[  4421.7s][INFO ] round  1975 | eps 0.154 | loss 0.00006 | Q +0.233 | buffer  60000 | val |D|/|D_greedy| 0.9583 (|D|=61.1)
+[  4519.0s][INFO ] round  2000 | eps 0.135 | loss 0.00006 | Q +0.318 | buffer  60000 | val |D|/|D_greedy| 0.9570 (|D|=61.3)
+[  4617.0s][INFO ] round  2025 | eps 0.116 | loss 0.00005 | Q +0.281 | buffer  60000 | val |D|/|D_greedy| 0.9609 (|D|=60.9)
+[  4717.1s][INFO ] round  2050 | eps 0.097 | loss 0.00005 | Q +0.298 | buffer  60000 | val |D|/|D_greedy| 0.9649 (|D|=61.3)
+[  4818.6s][INFO ] round  2075 | eps 0.078 | loss 0.00005 | Q +0.245 | buffer  60000 | val |D|/|D_greedy| 0.9509 (|D|=60.2)
+[  4921.7s][INFO ] round  2100 | eps 0.058 | loss 0.00004 | Q +0.339 | buffer  60000 | val |D|/|D_greedy| 0.9605 (|D|=60.9)
+[  5027.2s][INFO ] round  2125 | eps 0.050 | loss 0.00004 | Q +0.247 | buffer  60000 | val |D|/|D_greedy| 0.9535 (|D|=60.4)
+[  5132.7s][INFO ] round  2150 | eps 0.050 | loss 0.00004 | Q +0.300 | buffer  60000 | val |D|/|D_greedy| 0.9584 (|D|=60.8)
+[  5241.1s][INFO ] round  2175 | eps 0.050 | loss 0.00004 | Q +0.289 | buffer  60000 | val |D|/|D_greedy| 0.9483 (|D|=60.0)
+[  5351.6s][INFO ] round  2200 | eps 0.050 | loss 0.00003 | Q +0.310 | buffer  60000 | val |D|/|D_greedy| 0.9541 (|D|=60.7)
+[  5462.8s][INFO ] round  2225 | eps 0.050 | loss 0.00003 | Q +0.257 | buffer  60000 | val |D|/|D_greedy| 0.9472 (|D|=60.2)
+[  5573.4s][INFO ] round  2250 | eps 0.050 | loss 0.00003 | Q +0.379 | buffer  60000 | val |D|/|D_greedy| 0.9407 (|D|=59.6)  <-- best
+[  5684.6s][INFO ] round  2275 | eps 0.050 | loss 0.00003 | Q +0.367 | buffer  60000 | val |D|/|D_greedy| 0.9534 (|D|=60.4)
+[  5796.4s][INFO ] round  2300 | eps 0.050 | loss 0.00003 | Q +0.315 | buffer  60000 | val |D|/|D_greedy| 0.9580 (|D|=60.2)
+[  5909.6s][INFO ] round  2325 | eps 0.050 | loss 0.00003 | Q +0.320 | buffer  60000 | val |D|/|D_greedy| 0.9418 (|D|=60.1)
+[  6024.1s][INFO ] round  2350 | eps 0.050 | loss 0.00003 | Q +0.338 | buffer  60000 | val |D|/|D_greedy| 0.9432 (|D|=60.0)
+[  6137.2s][INFO ] round  2375 | eps 0.050 | loss 0.00003 | Q +0.290 | buffer  60000 | val |D|/|D_greedy| 0.9431 (|D|=60.2)
+[  6250.6s][INFO ] round  2400 | eps 0.050 | loss 0.00003 | Q +0.388 | buffer  60000 | val |D|/|D_greedy| 0.9494 (|D|=60.4)
+[  6363.6s][INFO ] round  2425 | eps 0.050 | loss 0.00003 | Q +0.276 | buffer  60000 | val |D|/|D_greedy| 0.9496 (|D|=60.4)
+[  6475.7s][INFO ] round  2450 | eps 0.050 | loss 0.00003 | Q +0.300 | buffer  60000 | val |D|/|D_greedy| 0.9476 (|D|=60.2)
+[  6589.1s][INFO ] round  2475 | eps 0.050 | loss 0.00003 | Q +0.363 | buffer  60000 | val |D|/|D_greedy| 0.9444 (|D|=59.8)
+[  6703.3s][INFO ] round  2500 | eps 0.050 | loss 0.00003 | Q +0.310 | buffer  60000 | val |D|/|D_greedy| 0.9511 (|D|=60.1)
+[  6817.7s][INFO ] round  2525 | eps 0.050 | loss 0.00003 | Q +0.390 | buffer  60000 | val |D|/|D_greedy| 0.9479 (|D|=60.1)
+[  6931.4s][INFO ] round  2550 | eps 0.050 | loss 0.00003 | Q +0.305 | buffer  60000 | val |D|/|D_greedy| 0.9519 (|D|=60.4)
+[  7047.3s][INFO ] round  2575 | eps 0.050 | loss 0.00003 | Q +0.330 | buffer  60000 | val |D|/|D_greedy| 0.9480 (|D|=60.2)
+[  7161.5s][INFO ] round  2600 | eps 0.050 | loss 0.00003 | Q +0.324 | buffer  60000 | val |D|/|D_greedy| 0.9538 (|D|=60.5)
+[  7275.7s][INFO ] round  2625 | eps 0.050 | loss 0.00003 | Q +0.365 | buffer  60000 | val |D|/|D_greedy| 0.9553 (|D|=60.4)
+[  7388.5s][INFO ] round  2650 | eps 0.050 | loss 0.00003 | Q +0.329 | buffer  60000 | val |D|/|D_greedy| 0.9635 (|D|=60.4)
+[  7503.6s][INFO ] round  2675 | eps 0.050 | loss 0.00003 | Q +0.369 | buffer  60000 | val |D|/|D_greedy| 0.9464 (|D|=59.8)
+[  7615.9s][INFO ] round  2700 | eps 0.050 | loss 0.00003 | Q +0.316 | buffer  60000 | val |D|/|D_greedy| 0.9575 (|D|=60.3)
+[  7730.6s][INFO ] round  2725 | eps 0.050 | loss 0.00003 | Q +0.339 | buffer  60000 | val |D|/|D_greedy| 0.9444 (|D|=59.8)
+[  7844.4s][INFO ] round  2750 | eps 0.050 | loss 0.00003 | Q +0.311 | buffer  60000 | val |D|/|D_greedy| 0.9488 (|D|=60.7)
+[  7959.4s][INFO ] round  2775 | eps 0.050 | loss 0.00002 | Q +0.270 | buffer  60000 | val |D|/|D_greedy| 0.9576 (|D|=60.3)
+[  8074.8s][INFO ] round  2800 | eps 0.050 | loss 0.00002 | Q +0.260 | buffer  60000 | val |D|/|D_greedy| 0.9481 (|D|=60.2)
+[  8189.8s][INFO ] round  2825 | eps 0.050 | loss 0.00002 | Q +0.323 | buffer  60000 | val |D|/|D_greedy| 0.9439 (|D|=59.9)
+[  8305.4s][INFO ] round  2850 | eps 0.050 | loss 0.00002 | Q +0.314 | buffer  60000 | val |D|/|D_greedy| 0.9488 (|D|=59.5)
+[  8417.7s][INFO ] round  2875 | eps 0.050 | loss 0.00002 | Q +0.312 | buffer  60000 | val |D|/|D_greedy| 0.9516 (|D|=60.7)
+[  8532.1s][INFO ] round  2900 | eps 0.050 | loss 0.00002 | Q +0.347 | buffer  60000 | val |D|/|D_greedy| 0.9546 (|D|=60.5)
+[  8644.8s][INFO ] round  2925 | eps 0.050 | loss 0.00002 | Q +0.372 | buffer  60000 | val |D|/|D_greedy| 0.9571 (|D|=60.6)
+[  8759.0s][INFO ] round  2950 | eps 0.050 | loss 0.00002 | Q +0.287 | buffer  60000 | val |D|/|D_greedy| 0.9515 (|D|=60.4)
+[  8873.1s][INFO ] round  2975 | eps 0.050 | loss 0.00002 | Q +0.342 | buffer  60000 | val |D|/|D_greedy| 0.9454 (|D|=60.1)
+[  8986.2s][INFO ] round  3000 | eps 0.050 | loss 0.00002 | Q +0.283 | buffer  60000 | val |D|/|D_greedy| 0.9508 (|D|=60.3)
+[  9009.5s][INFO ] training finished: 3005 rounds, 143856 gradient steps, 1,894,420 transitions, best val ratio 0.9407
+[  9009.6s][INFO ] checkpoint written -> /kaggle/working/out/mtds_gnn.pt
+[  9009.6s][INFO ] 
+[  9009.6s][INFO ] ==============================================================================
+[  9009.6s][INFO ]   BENCHMARK
+[  9009.6s][INFO ] ==============================================================================
+[  9139.8s][INFO ] [  1/192] er       n=200    m=823      ( 130.3s) {'Greedy': 32, 'Greedy+ILS': 30, 'GNN-RL': 31, 'GNN-RL (sampled)': 31, 'GNN-RL+ILS': 30, 'LP-LB': 27, 'Exact-ILP': 30}
+[  9270.2s][INFO ] [  2/192] er       n=200    m=818      ( 130.3s) {'Greedy': 32, 'Greedy+ILS': 31, 'GNN-RL': 32, 'GNN-RL (sampled)': 31, 'GNN-RL+ILS': 30, 'LP-LB': 27, 'Exact-ILP': 30}
+[  9400.5s][INFO ] [  3/192] er       n=200    m=838      ( 130.3s) {'Greedy': 33, 'Greedy+ILS': 31, 'GNN-RL': 30, 'GNN-RL (sampled)': 30, 'GNN-RL+ILS': 30, 'LP-LB': 26, 'Exact-ILP': 30}
+[  9411.1s][INFO ] [  4/192] er       n=500    m=1992     (  10.6s) {'Greedy': 88, 'Greedy+ILS': 81, 'GNN-RL': 81, 'GNN-RL (sampled)': 81, 'GNN-RL+ILS': 81, 'LP-LB': 69}
+[  9421.6s][INFO ] [  5/192] er       n=500    m=1999     (  10.5s) {'Greedy': 89, 'Greedy+ILS': 82, 'GNN-RL': 81, 'GNN-RL (sampled)': 81, 'GNN-RL+ILS': 79, 'LP-LB': 69}
+[  9432.2s][INFO ] [  6/192] er       n=500    m=2047     (  10.6s) {'Greedy': 93, 'Greedy+ILS': 83, 'GNN-RL': 83, 'GNN-RL (sampled)': 82, 'GNN-RL+ILS': 81, 'LP-LB': 70}
+[  9443.4s][INFO ] [  7/192] er       n=1000   m=4013     (  11.1s) {'Greedy': 180, 'Greedy+ILS': 164, 'GNN-RL': 162, 'GNN-RL (sampled)': 162, 'GNN-RL+ILS': 161, 'LP-LB': 137}
+[  9454.4s][INFO ] [  8/192] er       n=1000   m=4016     (  11.1s) {'Greedy': 176, 'Greedy+ILS': 161, 'GNN-RL': 162, 'GNN-RL (sampled)': 161, 'GNN-RL+ILS': 157, 'LP-LB': 136}
+[  9465.6s][INFO ] [  9/192] er       n=1000   m=4034     (  11.1s) {'Greedy': 184, 'Greedy+ILS': 163, 'GNN-RL': 162, 'GNN-RL (sampled)': 162, 'GNN-RL+ILS': 160, 'LP-LB': 139}
+[  9478.4s][INFO ] [ 10/192] er       n=2000   m=8021     (  12.8s) {'Greedy': 341, 'Greedy+ILS': 315, 'GNN-RL': 322, 'GNN-RL (sampled)': 322, 'GNN-RL+ILS': 314, 'LP-LB': 266}
+[  9491.2s][INFO ] [ 11/192] er       n=2000   m=8049     (  12.9s) {'Greedy': 350, 'Greedy+ILS': 329, 'GNN-RL': 332, 'GNN-RL (sampled)': 327, 'GNN-RL+ILS': 321, 'LP-LB': 274}
+[  9503.9s][INFO ] [ 12/192] er       n=2000   m=7943     (  12.7s) {'Greedy': 355, 'Greedy+ILS': 327, 'GNN-RL': 324, 'GNN-RL (sampled)': 324, 'GNN-RL+ILS': 317, 'LP-LB': 274}
+[  9525.2s][INFO ] [ 13/192] er       n=5000   m=19916    (  21.2s) {'Greedy': 891, 'Greedy+ILS': 847, 'GNN-RL': 836, 'GNN-RL (sampled)': 836, 'GNN-RL+ILS': 828, 'LP-LB': 689}
+[  9547.1s][INFO ] [ 14/192] er       n=5000   m=19953    (  21.9s) {'Greedy': 896, 'Greedy+ILS': 849, 'GNN-RL': 831, 'GNN-RL (sampled)': 831, 'GNN-RL+ILS': 822, 'LP-LB': 684}
+[  9569.0s][INFO ] [ 15/192] er       n=5000   m=19938    (  21.9s) {'Greedy': 882, 'Greedy+ILS': 839, 'GNN-RL': 823, 'GNN-RL (sampled)': 823, 'GNN-RL+ILS': 817, 'LP-LB': 688}
+[  9619.9s][INFO ] [ 16/192] er       n=10000  m=40119    (  50.9s) {'Greedy': 1785, 'Greedy+ILS': 1735, 'GNN-RL': 1668, 'GNN-RL (sampled)': 1668, 'GNN-RL+ILS': 1661, 'LP-LB': 1370}
+[  9672.2s][INFO ] [ 17/192] er       n=10000  m=39958    (  52.3s) {'Greedy': 1794, 'Greedy+ILS': 1711, 'GNN-RL': 1665, 'GNN-RL (sampled)': 1661, 'GNN-RL+ILS': 1657, 'LP-LB': 1372}
+[  9723.0s][INFO ] [ 18/192] er       n=10000  m=40023    (  50.8s) {'Greedy': 1792, 'Greedy+ILS': 1713, 'GNN-RL': 1669, 'GNN-RL (sampled)': 1666, 'GNN-RL+ILS': 1660, 'LP-LB': 1372}
+[  9899.0s][INFO ] [ 19/192] er       n=20000  m=79882    ( 176.0s) {'Greedy': 3570, 'Greedy+ILS': 3511, 'GNN-RL': 3344, 'GNN-RL (sampled)': 3344, 'GNN-RL+ILS': 3343, 'LP-LB': 2755}
+[ 10075.0s][INFO ] [ 20/192] er       n=20000  m=79876    ( 175.9s) {'Greedy': 3545, 'Greedy+ILS': 3503, 'GNN-RL': 3346, 'GNN-RL (sampled)': 3327, 'GNN-RL+ILS': 3327, 'LP-LB': 2739}
+[ 10256.0s][INFO ] [ 21/192] er       n=20000  m=80421    ( 181.0s) {'Greedy': 3526, 'Greedy+ILS': 3456, 'GNN-RL': 3324, 'GNN-RL (sampled)': 3323, 'GNN-RL+ILS': 3319, 'LP-LB': 2711}
+[ 11009.4s][INFO ] [ 22/192] er       n=50000  m=200268   ( 753.4s) {'Greedy': 8843, 'Greedy+ILS': 8809, 'GNN-RL': 8323, 'GNN-RL (sampled)': 8323, 'GNN-RL+ILS': 8323, 'LP-LB': None}
+[ 11818.6s][INFO ] [ 23/192] er       n=50000  m=200508   ( 809.2s) {'Greedy': 8886, 'Greedy+ILS': 8802, 'GNN-RL': 8316, 'GNN-RL (sampled)': 8309, 'GNN-RL+ILS': 8309, 'LP-LB': None}
+[ 12546.7s][INFO ] [ 24/192] er       n=50000  m=199695   ( 728.0s) {'Greedy': 8868, 'Greedy+ILS': 8815, 'GNN-RL': 8333, 'GNN-RL (sampled)': 8331, 'GNN-RL+ILS': 8331, 'LP-LB': None}
+[ 12557.5s][INFO ] [ 25/192] ba       n=200    m=784      (  10.8s) {'Greedy': 23, 'Greedy+ILS': 22, 'GNN-RL': 24, 'GNN-RL (sampled)': 22, 'GNN-RL+ILS': 22, 'LP-LB': 22, 'Exact-ILP': 22}
+[ 12568.7s][INFO ] [ 26/192] ba       n=200    m=784      (  11.2s) {'Greedy': 21, 'Greedy+ILS': 21, 'GNN-RL': 21, 'GNN-RL (sampled)': 21, 'GNN-RL+ILS': 21, 'LP-LB': 20, 'Exact-ILP': 21}
+[ 12579.4s][INFO ] [ 27/192] ba       n=200    m=784      (  10.7s) {'Greedy': 23, 'Greedy+ILS': 22, 'GNN-RL': 23, 'GNN-RL (sampled)': 23, 'GNN-RL+ILS': 22, 'LP-LB': 22, 'Exact-ILP': 22}
+[ 12589.9s][INFO ] [ 28/192] ba       n=500    m=1984     (  10.5s) {'Greedy': 65, 'Greedy+ILS': 59, 'GNN-RL': 60, 'GNN-RL (sampled)': 60, 'GNN-RL+ILS': 58, 'LP-LB': 54}
+[ 12600.3s][INFO ] [ 29/192] ba       n=500    m=1984     (  10.4s) {'Greedy': 58, 'Greedy+ILS': 55, 'GNN-RL': 57, 'GNN-RL (sampled)': 56, 'GNN-RL+ILS': 55, 'LP-LB': 51}
+[ 12610.8s][INFO ] [ 30/192] ba       n=500    m=1984     (  10.4s) {'Greedy': 59, 'Greedy+ILS': 55, 'GNN-RL': 57, 'GNN-RL (sampled)': 55, 'GNN-RL+ILS': 54, 'LP-LB': 51}
+[ 12621.5s][INFO ] [ 31/192] ba       n=1000   m=3984     (  10.8s) {'Greedy': 111, 'Greedy+ILS': 108, 'GNN-RL': 113, 'GNN-RL (sampled)': 111, 'GNN-RL+ILS': 108, 'LP-LB': 104}
+[ 12632.3s][INFO ] [ 32/192] ba       n=1000   m=3984     (  10.8s) {'Greedy': 111, 'Greedy+ILS': 103, 'GNN-RL': 112, 'GNN-RL (sampled)': 109, 'GNN-RL+ILS': 104, 'LP-LB': 98}
+[ 12643.2s][INFO ] [ 33/192] ba       n=1000   m=3984     (  10.9s) {'Greedy': 112, 'Greedy+ILS': 106, 'GNN-RL': 114, 'GNN-RL (sampled)': 113, 'GNN-RL+ILS': 106, 'LP-LB': 103}
+[ 12655.2s][INFO ] [ 34/192] ba       n=2000   m=7984     (  12.0s) {'Greedy': 229, 'Greedy+ILS': 217, 'GNN-RL': 233, 'GNN-RL (sampled)': 233, 'GNN-RL+ILS': 216, 'LP-LB': 208}
+[ 12667.3s][INFO ] [ 35/192] ba       n=2000   m=7984     (  12.0s) {'Greedy': 239, 'Greedy+ILS': 222, 'GNN-RL': 238, 'GNN-RL (sampled)': 232, 'GNN-RL+ILS': 218, 'LP-LB': 206}
+[ 12679.3s][INFO ] [ 36/192] ba       n=2000   m=7984     (  12.1s) {'Greedy': 232, 'Greedy+ILS': 218, 'GNN-RL': 235, 'GNN-RL (sampled)': 235, 'GNN-RL+ILS': 217, 'LP-LB': 206}
+[ 12697.2s][INFO ] [ 37/192] ba       n=5000   m=19984    (  17.8s) {'Greedy': 555, 'Greedy+ILS': 536, 'GNN-RL': 587, 'GNN-RL (sampled)': 584, 'GNN-RL+ILS': 532, 'LP-LB': 500}
+[ 12714.5s][INFO ] [ 38/192] ba       n=5000   m=19984    (  17.3s) {'Greedy': 573, 'Greedy+ILS': 546, 'GNN-RL': 594, 'GNN-RL (sampled)': 593, 'GNN-RL+ILS': 544, 'LP-LB': 508}
+[ 12731.8s][INFO ] [ 39/192] ba       n=5000   m=19984    (  17.3s) {'Greedy': 569, 'Greedy+ILS': 545, 'GNN-RL': 599, 'GNN-RL (sampled)': 599, 'GNN-RL+ILS': 549, 'LP-LB': 511}
+[ 12764.4s][INFO ] [ 40/192] ba       n=10000  m=39984    (  32.6s) {'Greedy': 1120, 'Greedy+ILS': 1095, 'GNN-RL': 1188, 'GNN-RL (sampled)': 1188, 'GNN-RL+ILS': 1085, 'LP-LB': 1003}
+[ 12796.5s][INFO ] [ 41/192] ba       n=10000  m=39984    (  32.1s) {'Greedy': 1106, 'Greedy+ILS': 1065, 'GNN-RL': 1179, 'GNN-RL (sampled)': 1179, 'GNN-RL+ILS': 1077, 'LP-LB': 1001}
+[ 12827.5s][INFO ] [ 42/192] ba       n=10000  m=39984    (  31.0s) {'Greedy': 1138, 'Greedy+ILS': 1100, 'GNN-RL': 1221, 'GNN-RL (sampled)': 1207, 'GNN-RL+ILS': 1096, 'LP-LB': 1020}
+[ 12893.0s][INFO ] [ 43/192] ba       n=20000  m=79984    (  65.5s) {'Greedy': 2209, 'Greedy+ILS': 2153, 'GNN-RL': 2335, 'GNN-RL (sampled)': 2335, 'GNN-RL+ILS': 2158, 'LP-LB': 1979}
+[ 12957.5s][INFO ] [ 44/192] ba       n=20000  m=79984    (  64.4s) {'Greedy': 2211, 'Greedy+ILS': 2146, 'GNN-RL': 2361, 'GNN-RL (sampled)': 2361, 'GNN-RL+ILS': 2164, 'LP-LB': 1973}
+[ 13021.9s][INFO ] [ 45/192] ba       n=20000  m=79984    (  64.4s) {'Greedy': 2253, 'Greedy+ILS': 2203, 'GNN-RL': 2424, 'GNN-RL (sampled)': 2408, 'GNN-RL+ILS': 2216, 'LP-LB': 2008}
+[ 13151.3s][INFO ] [ 46/192] ba       n=50000  m=199984   ( 129.4s) {'Greedy': 5597, 'Greedy+ILS': 5542, 'GNN-RL': 5862, 'GNN-RL (sampled)': 5859, 'GNN-RL+ILS': 5602, 'LP-LB': 5014}
+[ 13283.1s][INFO ] [ 47/192] ba       n=50000  m=199984   ( 131.8s) {'Greedy': 5593, 'Greedy+ILS': 5535, 'GNN-RL': 5859, 'GNN-RL (sampled)': 5859, 'GNN-RL+ILS': 5578, 'LP-LB': 4986}
+[ 13410.5s][INFO ] [ 48/192] ba       n=50000  m=199984   ( 127.4s) {'Greedy': 5566, 'Greedy+ILS': 5502, 'GNN-RL': 5831, 'GNN-RL (sampled)': 5829, 'GNN-RL+ILS': 5543, 'LP-LB': 4976}
+[ 13456.9s][INFO ] [ 49/192] ws       n=200    m=598      (  46.5s) {'Greedy': 47, 'Greedy+ILS': 40, 'GNN-RL': 42, 'GNN-RL (sampled)': 41, 'GNN-RL+ILS': 40, 'LP-LB': 34, 'Exact-ILP': 40}
+[ 13480.9s][INFO ] [ 50/192] ws       n=200    m=598      (  24.0s) {'Greedy': 43, 'Greedy+ILS': 40, 'GNN-RL': 41, 'GNN-RL (sampled)': 40, 'GNN-RL+ILS': 39, 'LP-LB': 34, 'Exact-ILP': 38}
+[ 13496.3s][INFO ] [ 51/192] ws       n=200    m=598      (  15.3s) {'Greedy': 45, 'Greedy+ILS': 40, 'GNN-RL': 39, 'GNN-RL (sampled)': 39, 'GNN-RL+ILS': 39, 'LP-LB': 34, 'Exact-ILP': 38}
+[ 13506.9s][INFO ] [ 52/192] ws       n=500    m=1499     (  10.6s) {'Greedy': 111, 'Greedy+ILS': 99, 'GNN-RL': 103, 'GNN-RL (sampled)': 103, 'GNN-RL+ILS': 101, 'LP-LB': 84}
+[ 13517.4s][INFO ] [ 53/192] ws       n=500    m=1500     (  10.6s) {'Greedy': 109, 'Greedy+ILS': 100, 'GNN-RL': 102, 'GNN-RL (sampled)': 102, 'GNN-RL+ILS': 98, 'LP-LB': 84}
+[ 13528.0s][INFO ] [ 54/192] ws       n=500    m=1499     (  10.6s) {'Greedy': 114, 'Greedy+ILS': 100, 'GNN-RL': 106, 'GNN-RL (sampled)': 102, 'GNN-RL+ILS': 101, 'LP-LB': 84}
+[ 13539.1s][INFO ] [ 55/192] ws       n=1000   m=2997     (  11.1s) {'Greedy': 225, 'Greedy+ILS': 201, 'GNN-RL': 205, 'GNN-RL (sampled)': 204, 'GNN-RL+ILS': 197, 'LP-LB': 167}
+[ 13550.3s][INFO ] [ 56/192] ws       n=1000   m=2997     (  11.2s) {'Greedy': 219, 'Greedy+ILS': 202, 'GNN-RL': 205, 'GNN-RL (sampled)': 205, 'GNN-RL+ILS': 199, 'LP-LB': 167}
+[ 13561.3s][INFO ] [ 57/192] ws       n=1000   m=2997     (  11.1s) {'Greedy': 216, 'Greedy+ILS': 203, 'GNN-RL': 208, 'GNN-RL (sampled)': 205, 'GNN-RL+ILS': 201, 'LP-LB': 166}
+[ 13574.0s][INFO ] [ 58/192] ws       n=2000   m=6000     (  12.7s) {'Greedy': 443, 'Greedy+ILS': 411, 'GNN-RL': 417, 'GNN-RL (sampled)': 417, 'GNN-RL+ILS': 408, 'LP-LB': 333}
+[ 13586.6s][INFO ] [ 59/192] ws       n=2000   m=5999     (  12.6s) {'Greedy': 438, 'Greedy+ILS': 407, 'GNN-RL': 415, 'GNN-RL (sampled)': 414, 'GNN-RL+ILS': 401, 'LP-LB': 333}
+[ 13599.0s][INFO ] [ 60/192] ws       n=2000   m=6000     (  12.5s) {'Greedy': 428, 'Greedy+ILS': 405, 'GNN-RL': 411, 'GNN-RL (sampled)': 411, 'GNN-RL+ILS': 402, 'LP-LB': 334}
+[ 13618.3s][INFO ] [ 61/192] ws       n=5000   m=14999    (  19.2s) {'Greedy': 1093, 'Greedy+ILS': 1054, 'GNN-RL': 1038, 'GNN-RL (sampled)': 1038, 'GNN-RL+ILS': 1033, 'LP-LB': 833}
+[ 13637.6s][INFO ] [ 62/192] ws       n=5000   m=14997    (  19.3s) {'Greedy': 1099, 'Greedy+ILS': 1049, 'GNN-RL': 1043, 'GNN-RL (sampled)': 1041, 'GNN-RL+ILS': 1032, 'LP-LB': 833}
+[ 13656.6s][INFO ] [ 63/192] ws       n=5000   m=14998    (  18.9s) {'Greedy': 1096, 'Greedy+ILS': 1051, 'GNN-RL': 1040, 'GNN-RL (sampled)': 1035, 'GNN-RL+ILS': 1032, 'LP-LB': 832}
+[ 13692.0s][INFO ] [ 64/192] ws       n=10000  m=29999    (  35.4s) {'Greedy': 2195, 'Greedy+ILS': 2137, 'GNN-RL': 2079, 'GNN-RL (sampled)': 2079, 'GNN-RL+ILS': 2074, 'LP-LB': 1665}
+[ 13730.0s][INFO ] [ 65/192] ws       n=10000  m=30000    (  38.0s) {'Greedy': 2190, 'Greedy+ILS': 2123, 'GNN-RL': 2071, 'GNN-RL (sampled)': 2071, 'GNN-RL+ILS': 2069, 'LP-LB': 1661}
+[ 13765.4s][INFO ] [ 66/192] ws       n=10000  m=29999    (  35.4s) {'Greedy': 2199, 'Greedy+ILS': 2127, 'GNN-RL': 2074, 'GNN-RL (sampled)': 2066, 'GNN-RL+ILS': 2065, 'LP-LB': 1662}
+[ 13854.7s][INFO ] [ 67/192] ws       n=20000  m=59999    (  89.4s) {'Greedy': 4389, 'Greedy+ILS': 4317, 'GNN-RL': 4155, 'GNN-RL (sampled)': 4149, 'GNN-RL+ILS': 4149, 'LP-LB': 3327}
+[ 13944.4s][INFO ] [ 68/192] ws       n=20000  m=60000    (  89.7s) {'Greedy': 4357, 'Greedy+ILS': 4277, 'GNN-RL': 4141, 'GNN-RL (sampled)': 4141, 'GNN-RL+ILS': 4141, 'LP-LB': 3329}
+[ 14040.4s][INFO ] [ 69/192] ws       n=20000  m=59999    (  96.0s) {'Greedy': 4375, 'Greedy+ILS': 4297, 'GNN-RL': 4163, 'GNN-RL (sampled)': 4163, 'GNN-RL+ILS': 4163, 'LP-LB': 3329}
+[ 14732.8s][INFO ] [ 70/192] ws       n=50000  m=149999   ( 692.4s) {'Greedy': 10964, 'Greedy+ILS': 10889, 'GNN-RL': 10368, 'GNN-RL (sampled)': 10368, 'GNN-RL+ILS': 10368, 'LP-LB': 8325}
+[ 15435.6s][INFO ] [ 71/192] ws       n=50000  m=149998   ( 702.7s) {'Greedy': 10976, 'Greedy+ILS': 10875, 'GNN-RL': 10340, 'GNN-RL (sampled)': 10340, 'GNN-RL+ILS': 10340, 'LP-LB': None}
+[ 16136.0s][INFO ] [ 72/192] ws       n=50000  m=150000   ( 700.5s) {'Greedy': 10933, 'Greedy+ILS': 10877, 'GNN-RL': 10311, 'GNN-RL (sampled)': 10311, 'GNN-RL+ILS': 10311, 'LP-LB': None}
+[ 16146.6s][INFO ] [ 73/192] rgg      n=200    m=703      (  10.5s) {'Greedy': 46, 'Greedy+ILS': 40, 'GNN-RL': 40, 'GNN-RL (sampled)': 40, 'GNN-RL+ILS': 40, 'LP-LB': 34, 'Exact-ILP': 40}
+[ 16156.9s][INFO ] [ 74/192] rgg      n=200    m=710      (  10.4s) {'Greedy': 42, 'Greedy+ILS': 37, 'GNN-RL': 38, 'GNN-RL (sampled)': 37, 'GNN-RL+ILS': 37, 'LP-LB': 34, 'Exact-ILP': 37}
+[ 16167.3s][INFO ] [ 75/192] rgg      n=200    m=693      (  10.3s) {'Greedy': 39, 'Greedy+ILS': 38, 'GNN-RL': 39, 'GNN-RL (sampled)': 38, 'GNN-RL+ILS': 38, 'LP-LB': 34, 'Exact-ILP': 38}
+[ 16177.8s][INFO ] [ 76/192] rgg      n=500    m=1821     (  10.5s) {'Greedy': 101, 'Greedy+ILS': 88, 'GNN-RL': 90, 'GNN-RL (sampled)': 89, 'GNN-RL+ILS': 88, 'LP-LB': 80}
+[ 16188.3s][INFO ] [ 77/192] rgg      n=500    m=1861     (  10.5s) {'Greedy': 95, 'Greedy+ILS': 90, 'GNN-RL': 92, 'GNN-RL (sampled)': 92, 'GNN-RL+ILS': 90, 'LP-LB': 79}
+[ 16198.9s][INFO ] [ 78/192] rgg      n=500    m=1871     (  10.6s) {'Greedy': 102, 'Greedy+ILS': 90, 'GNN-RL': 95, 'GNN-RL (sampled)': 93, 'GNN-RL+ILS': 90, 'LP-LB': 78}
+[ 16209.9s][INFO ] [ 79/192] rgg      n=1000   m=3752     (  11.0s) {'Greedy': 196, 'Greedy+ILS': 178, 'GNN-RL': 184, 'GNN-RL (sampled)': 183, 'GNN-RL+ILS': 178, 'LP-LB': 157}
+[ 16220.9s][INFO ] [ 80/192] rgg      n=1000   m=3890     (  11.0s) {'Greedy': 188, 'Greedy+ILS': 173, 'GNN-RL': 181, 'GNN-RL (sampled)': 178, 'GNN-RL+ILS': 176, 'LP-LB': 155}
+[ 16231.8s][INFO ] [ 81/192] rgg      n=1000   m=3891     (  11.0s) {'Greedy': 192, 'Greedy+ILS': 177, 'GNN-RL': 181, 'GNN-RL (sampled)': 181, 'GNN-RL+ILS': 178, 'LP-LB': 153}
+[ 16244.0s][INFO ] [ 82/192] rgg      n=2000   m=7918     (  12.1s) {'Greedy': 380, 'Greedy+ILS': 348, 'GNN-RL': 351, 'GNN-RL (sampled)': 351, 'GNN-RL+ILS': 346, 'LP-LB': 299}
+[ 16255.8s][INFO ] [ 83/192] rgg      n=2000   m=7933     (  11.9s) {'Greedy': 374, 'Greedy+ILS': 348, 'GNN-RL': 355, 'GNN-RL (sampled)': 354, 'GNN-RL+ILS': 345, 'LP-LB': 300}
+[ 16267.8s][INFO ] [ 84/192] rgg      n=2000   m=7621     (  12.0s) {'Greedy': 392, 'Greedy+ILS': 355, 'GNN-RL': 367, 'GNN-RL (sampled)': 367, 'GNN-RL+ILS': 358, 'LP-LB': 307}
+[ 16283.6s][INFO ] [ 85/192] rgg      n=5000   m=19587    (  15.8s) {'Greedy': 948, 'Greedy+ILS': 895, 'GNN-RL': 882, 'GNN-RL (sampled)': 881, 'GNN-RL+ILS': 880, 'LP-LB': 739}
+[ 16299.1s][INFO ] [ 86/192] rgg      n=5000   m=19383    (  15.5s) {'Greedy': 963, 'Greedy+ILS': 898, 'GNN-RL': 892, 'GNN-RL (sampled)': 892, 'GNN-RL+ILS': 890, 'LP-LB': 749}
+[ 16315.1s][INFO ] [ 87/192] rgg      n=5000   m=19728    (  16.0s) {'Greedy': 944, 'Greedy+ILS': 886, 'GNN-RL': 883, 'GNN-RL (sampled)': 883, 'GNN-RL+ILS': 878, 'LP-LB': 738}
+[ 16340.0s][INFO ] [ 88/192] rgg      n=10000  m=39685    (  24.9s) {'Greedy': 1868, 'Greedy+ILS': 1802, 'GNN-RL': 1757, 'GNN-RL (sampled)': 1751, 'GNN-RL+ILS': 1750, 'LP-LB': 1473}
+[ 16364.0s][INFO ] [ 89/192] rgg      n=10000  m=39034    (  24.0s) {'Greedy': 1866, 'Greedy+ILS': 1808, 'GNN-RL': 1778, 'GNN-RL (sampled)': 1776, 'GNN-RL+ILS': 1772, 'LP-LB': 1471}
+[ 16388.3s][INFO ] [ 90/192] rgg      n=10000  m=39711    (  24.3s) {'Greedy': 1854, 'Greedy+ILS': 1798, 'GNN-RL': 1751, 'GNN-RL (sampled)': 1749, 'GNN-RL+ILS': 1749, 'LP-LB': 1453}
+[ 16431.5s][INFO ] [ 91/192] rgg      n=20000  m=79189    (  43.2s) {'Greedy': 3737, 'Greedy+ILS': 3655, 'GNN-RL': 3514, 'GNN-RL (sampled)': 3514, 'GNN-RL+ILS': 3510, 'LP-LB': 2916}
+[ 16474.4s][INFO ] [ 92/192] rgg      n=20000  m=79463    (  42.9s) {'Greedy': 3731, 'Greedy+ILS': 3654, 'GNN-RL': 3487, 'GNN-RL (sampled)': 3487, 'GNN-RL+ILS': 3485, 'LP-LB': 2901}
+[ 16518.4s][INFO ] [ 93/192] rgg      n=20000  m=79683    (  44.0s) {'Greedy': 3699, 'Greedy+ILS': 3647, 'GNN-RL': 3515, 'GNN-RL (sampled)': 3514, 'GNN-RL+ILS': 3514, 'LP-LB': 2897}
+[ 16604.2s][INFO ] [ 94/192] rgg      n=50000  m=198100   (  85.7s) {'Greedy': 9327, 'Greedy+ILS': 9243, 'GNN-RL': 8791, 'GNN-RL (sampled)': 8788, 'GNN-RL+ILS': 8788, 'LP-LB': 7248}
+[ 16700.7s][INFO ] [ 95/192] rgg      n=50000  m=198085   (  96.5s) {'Greedy': 9300, 'Greedy+ILS': 9188, 'GNN-RL': 8761, 'GNN-RL (sampled)': 8756, 'GNN-RL+ILS': 8756, 'LP-LB': 7228}
+[ 16786.2s][INFO ] [ 96/192] rgg      n=50000  m=198301   (  85.5s) {'Greedy': 9297, 'Greedy+ILS': 9198, 'GNN-RL': 8750, 'GNN-RL (sampled)': 8750, 'GNN-RL+ILS': 8750, 'LP-LB': 7229}
+[ 16796.5s][INFO ] [ 97/192] plc      n=200    m=590      (  10.3s) {'Greedy': 30, 'Greedy+ILS': 28, 'GNN-RL': 28, 'GNN-RL (sampled)': 28, 'GNN-RL+ILS': 28, 'LP-LB': 28, 'Exact-ILP': 28}
+[ 16806.8s][INFO ] [ 98/192] plc      n=200    m=589      (  10.3s) {'Greedy': 30, 'Greedy+ILS': 28, 'GNN-RL': 29, 'GNN-RL (sampled)': 29, 'GNN-RL+ILS': 28, 'LP-LB': 28, 'Exact-ILP': 28}
+[ 16817.1s][INFO ] [ 99/192] plc      n=200    m=591      (  10.3s) {'Greedy': 27, 'Greedy+ILS': 27, 'GNN-RL': 27, 'GNN-RL (sampled)': 27, 'GNN-RL+ILS': 27, 'LP-LB': 27, 'Exact-ILP': 27}
+[ 16827.5s][INFO ] [100/192] plc      n=500    m=1491     (  10.4s) {'Greedy': 62, 'Greedy+ILS': 60, 'GNN-RL': 62, 'GNN-RL (sampled)': 62, 'GNN-RL+ILS': 60, 'LP-LB': 59}
+[ 16838.1s][INFO ] [101/192] plc      n=500    m=1490     (  10.5s) {'Greedy': 75, 'Greedy+ILS': 71, 'GNN-RL': 72, 'GNN-RL (sampled)': 72, 'GNN-RL+ILS': 71, 'LP-LB': 69}
+[ 16848.6s][INFO ] [102/192] plc      n=500    m=1491     (  10.5s) {'Greedy': 69, 'Greedy+ILS': 66, 'GNN-RL': 68, 'GNN-RL (sampled)': 66, 'GNN-RL+ILS': 66, 'LP-LB': 65}
+[ 16859.5s][INFO ] [103/192] plc      n=1000   m=2988     (  10.9s) {'Greedy': 124, 'Greedy+ILS': 120, 'GNN-RL': 124, 'GNN-RL (sampled)': 123, 'GNN-RL+ILS': 120, 'LP-LB': 120}
+[ 16870.4s][INFO ] [104/192] plc      n=1000   m=2990     (  11.0s) {'Greedy': 130, 'Greedy+ILS': 125, 'GNN-RL': 130, 'GNN-RL (sampled)': 130, 'GNN-RL+ILS': 125, 'LP-LB': 125}
+[ 16881.3s][INFO ] [105/192] plc      n=1000   m=2989     (  10.8s) {'Greedy': 126, 'Greedy+ILS': 122, 'GNN-RL': 128, 'GNN-RL (sampled)': 125, 'GNN-RL+ILS': 122, 'LP-LB': 122}
+[ 16893.6s][INFO ] [106/192] plc      n=2000   m=5989     (  12.3s) {'Greedy': 277, 'Greedy+ILS': 260, 'GNN-RL': 267, 'GNN-RL (sampled)': 267, 'GNN-RL+ILS': 260, 'LP-LB': 256}
+[ 16905.9s][INFO ] [107/192] plc      n=2000   m=5988     (  12.2s) {'Greedy': 252, 'Greedy+ILS': 248, 'GNN-RL': 257, 'GNN-RL (sampled)': 257, 'GNN-RL+ILS': 248, 'LP-LB': 245}
+[ 16918.2s][INFO ] [108/192] plc      n=2000   m=5988     (  12.3s) {'Greedy': 267, 'Greedy+ILS': 256, 'GNN-RL': 261, 'GNN-RL (sampled)': 261, 'GNN-RL+ILS': 255, 'LP-LB': 252}
+[ 16936.7s][INFO ] [109/192] plc      n=5000   m=14985    (  18.5s) {'Greedy': 670, 'Greedy+ILS': 654, 'GNN-RL': 672, 'GNN-RL (sampled)': 672, 'GNN-RL+ILS': 655, 'LP-LB': 640}
+[ 16955.2s][INFO ] [110/192] plc      n=5000   m=14988    (  18.5s) {'Greedy': 674, 'Greedy+ILS': 653, 'GNN-RL': 684, 'GNN-RL (sampled)': 681, 'GNN-RL+ILS': 651, 'LP-LB': 639}
+[ 16973.3s][INFO ] [111/192] plc      n=5000   m=14987    (  18.1s) {'Greedy': 674, 'Greedy+ILS': 648, 'GNN-RL': 675, 'GNN-RL (sampled)': 675, 'GNN-RL+ILS': 648, 'LP-LB': 633}
+[ 17006.4s][INFO ] [112/192] plc      n=10000  m=29991    (  33.1s) {'Greedy': 1324, 'Greedy+ILS': 1288, 'GNN-RL': 1338, 'GNN-RL (sampled)': 1337, 'GNN-RL+ILS': 1289, 'LP-LB': 1250}
+[ 17039.1s][INFO ] [113/192] plc      n=10000  m=29987    (  32.7s) {'Greedy': 1340, 'Greedy+ILS': 1295, 'GNN-RL': 1357, 'GNN-RL (sampled)': 1356, 'GNN-RL+ILS': 1294, 'LP-LB': 1260}
+[ 17071.5s][INFO ] [114/192] plc      n=10000  m=29987    (  32.4s) {'Greedy': 1363, 'Greedy+ILS': 1314, 'GNN-RL': 1383, 'GNN-RL (sampled)': 1371, 'GNN-RL+ILS': 1320, 'LP-LB': 1277}
+[ 17135.9s][INFO ] [115/192] plc      n=20000  m=59988    (  64.4s) {'Greedy': 2654, 'Greedy+ILS': 2609, 'GNN-RL': 2689, 'GNN-RL (sampled)': 2689, 'GNN-RL+ILS': 2605, 'LP-LB': 2511}
+[ 17201.0s][INFO ] [116/192] plc      n=20000  m=59987    (  65.1s) {'Greedy': 2671, 'Greedy+ILS': 2611, 'GNN-RL': 2697, 'GNN-RL (sampled)': 2689, 'GNN-RL+ILS': 2604, 'LP-LB': 2512}
+[ 17265.4s][INFO ] [117/192] plc      n=20000  m=59985    (  64.3s) {'Greedy': 2683, 'Greedy+ILS': 2637, 'GNN-RL': 2696, 'GNN-RL (sampled)': 2693, 'GNN-RL+ILS': 2632, 'LP-LB': 2540}
+[ 17378.3s][INFO ] [118/192] plc      n=50000  m=149987   ( 112.9s) {'Greedy': 6732, 'Greedy+ILS': 6665, 'GNN-RL': 6731, 'GNN-RL (sampled)': 6730, 'GNN-RL+ILS': 6632, 'LP-LB': 6341}
+[ 17497.0s][INFO ] [119/192] plc      n=50000  m=149988   ( 118.7s) {'Greedy': 6670, 'Greedy+ILS': 6616, 'GNN-RL': 6653, 'GNN-RL (sampled)': 6653, 'GNN-RL+ILS': 6581, 'LP-LB': 6302}
+[ 17613.0s][INFO ] [120/192] plc      n=50000  m=149987   ( 116.1s) {'Greedy': 6644, 'Greedy+ILS': 6597, 'GNN-RL': 6648, 'GNN-RL (sampled)': 6648, 'GNN-RL+ILS': 6560, 'LP-LB': 6287}
+[ 17623.5s][INFO ] [121/192] grid     n=196    m=364      (  10.4s) {'Greedy': 63, 'Greedy+ILS': 56, 'GNN-RL': 58, 'GNN-RL (sampled)': 57, 'GNN-RL+ILS': 56, 'LP-LB': 56, 'Exact-ILP': 56}
+[ 17633.9s][INFO ] [122/192] grid     n=196    m=364      (  10.4s) {'Greedy': 63, 'Greedy+ILS': 56, 'GNN-RL': 58, 'GNN-RL (sampled)': 57, 'GNN-RL+ILS': 56, 'LP-LB': 56, 'Exact-ILP': 56}
+[ 17644.3s][INFO ] [123/192] grid     n=196    m=364      (  10.4s) {'Greedy': 63, 'Greedy+ILS': 56, 'GNN-RL': 58, 'GNN-RL (sampled)': 57, 'GNN-RL+ILS': 56, 'LP-LB': 56, 'Exact-ILP': 56}
+[ 17655.0s][INFO ] [124/192] grid     n=506    m=967      (  10.6s) {'Greedy': 151, 'Greedy+ILS': 142, 'GNN-RL': 149, 'GNN-RL (sampled)': 144, 'GNN-RL+ILS': 143, 'LP-LB': 137}
+[ 17665.7s][INFO ] [125/192] grid     n=506    m=967      (  10.7s) {'Greedy': 151, 'Greedy+ILS': 143, 'GNN-RL': 149, 'GNN-RL (sampled)': 145, 'GNN-RL+ILS': 143, 'LP-LB': 137}
+[ 17676.3s][INFO ] [126/192] grid     n=506    m=967      (  10.6s) {'Greedy': 151, 'Greedy+ILS': 143, 'GNN-RL': 149, 'GNN-RL (sampled)': 144, 'GNN-RL+ILS': 143, 'LP-LB': 137}
+[ 17687.4s][INFO ] [127/192] grid     n=992    m=1921     (  11.1s) {'Greedy': 285, 'Greedy+ILS': 273, 'GNN-RL': 273, 'GNN-RL (sampled)': 273, 'GNN-RL+ILS': 273, 'LP-LB': 264}
+[ 17698.5s][INFO ] [128/192] grid     n=992    m=1921     (  11.1s) {'Greedy': 285, 'Greedy+ILS': 272, 'GNN-RL': 273, 'GNN-RL (sampled)': 273, 'GNN-RL+ILS': 273, 'LP-LB': 264}
+[ 17709.7s][INFO ] [129/192] grid     n=992    m=1921     (  11.1s) {'Greedy': 285, 'Greedy+ILS': 273, 'GNN-RL': 273, 'GNN-RL (sampled)': 273, 'GNN-RL+ILS': 273, 'LP-LB': 264}
+[ 17722.0s][INFO ] [130/192] grid     n=1980   m=3871     (  12.3s) {'Greedy': 547, 'Greedy+ILS': 536, 'GNN-RL': 531, 'GNN-RL (sampled)': 530, 'GNN-RL+ILS': 529, 'LP-LB': 517}
+[ 17734.5s][INFO ] [131/192] grid     n=1980   m=3871     (  12.4s) {'Greedy': 547, 'Greedy+ILS': 537, 'GNN-RL': 531, 'GNN-RL (sampled)': 531, 'GNN-RL+ILS': 530, 'LP-LB': 517}
+[ 17746.9s][INFO ] [132/192] grid     n=1980   m=3871     (  12.4s) {'Greedy': 547, 'Greedy+ILS': 538, 'GNN-RL': 531, 'GNN-RL (sampled)': 530, 'GNN-RL+ILS': 529, 'LP-LB': 517}
+[ 17765.4s][INFO ] [133/192] grid     n=4970   m=9799     (  18.5s) {'Greedy': 1327, 'Greedy+ILS': 1322, 'GNN-RL': 1313, 'GNN-RL (sampled)': 1312, 'GNN-RL+ILS': 1312, 'LP-LB': 1277}
+[ 17784.1s][INFO ] [134/192] grid     n=4970   m=9799     (  18.6s) {'Greedy': 1327, 'Greedy+ILS': 1320, 'GNN-RL': 1313, 'GNN-RL (sampled)': 1312, 'GNN-RL+ILS': 1312, 'LP-LB': 1277}
+[ 17802.7s][INFO ] [135/192] grid     n=4970   m=9799     (  18.6s) {'Greedy': 1327, 'Greedy+ILS': 1320, 'GNN-RL': 1313, 'GNN-RL (sampled)': 1312, 'GNN-RL+ILS': 1312, 'LP-LB': 1277}
+[ 17839.2s][INFO ] [136/192] grid     n=10000  m=19800    (  36.4s) {'Greedy': 2643, 'Greedy+ILS': 2638, 'GNN-RL': 2614, 'GNN-RL (sampled)': 2614, 'GNN-RL+ILS': 2614, 'LP-LB': 2550}
+[ 17875.8s][INFO ] [137/192] grid     n=10000  m=19800    (  36.6s) {'Greedy': 2643, 'Greedy+ILS': 2637, 'GNN-RL': 2617, 'GNN-RL (sampled)': 2614, 'GNN-RL+ILS': 2612, 'LP-LB': 2550}
+[ 17912.4s][INFO ] [138/192] grid     n=10000  m=19800    (  36.6s) {'Greedy': 2643, 'Greedy+ILS': 2637, 'GNN-RL': 2617, 'GNN-RL (sampled)': 2614, 'GNN-RL+ILS': 2614, 'LP-LB': 2550}
+[ 17987.6s][INFO ] [139/192] grid     n=20022  m=39761    (  75.1s) {'Greedy': 5178, 'Greedy+ILS': 5176, 'GNN-RL': 5287, 'GNN-RL (sampled)': 5271, 'GNN-RL+ILS': 5266, 'LP-LB': 5076}
+[ 18060.3s][INFO ] [140/192] grid     n=20022  m=39761    (  72.7s) {'Greedy': 5178, 'Greedy+ILS': 5176, 'GNN-RL': 5321, 'GNN-RL (sampled)': 5294, 'GNN-RL+ILS': 5289, 'LP-LB': 5076}
+[ 18135.7s][INFO ] [141/192] grid     n=20022  m=39761    (  75.4s) {'Greedy': 5178, 'Greedy+ILS': 5176, 'GNN-RL': 5279, 'GNN-RL (sampled)': 5279, 'GNN-RL+ILS': 5274, 'LP-LB': 5076}
+[ 18244.1s][INFO ] [142/192] grid     n=49952  m=99457    ( 108.4s) {'Greedy': 12765, 'Greedy+ILS': 12765, 'GNN-RL': 13173, 'GNN-RL (sampled)': 13173, 'GNN-RL+ILS': 13173, 'LP-LB': 12600}
+[ 18351.9s][INFO ] [143/192] grid     n=49952  m=99457    ( 107.7s) {'Greedy': 12765, 'Greedy+ILS': 12764, 'GNN-RL': 13203, 'GNN-RL (sampled)': 13203, 'GNN-RL+ILS': 13203, 'LP-LB': 12600}
+[ 18459.4s][INFO ] [144/192] grid     n=49952  m=99457    ( 107.5s) {'Greedy': 12765, 'Greedy+ILS': 12763, 'GNN-RL': 13209, 'GNN-RL (sampled)': 13209, 'GNN-RL+ILS': 13209, 'LP-LB': 12600}
+[ 18469.9s][INFO ] [145/192] tri      n=105    m=274      (  10.5s) {'Greedy': 28, 'Greedy+ILS': 25, 'GNN-RL': 25, 'GNN-RL (sampled)': 25, 'GNN-RL+ILS': 25, 'LP-LB': 21, 'Exact-ILP': 25}
+[ 18480.4s][INFO ] [146/192] tri      n=105    m=274      (  10.5s) {'Greedy': 28, 'Greedy+ILS': 25, 'GNN-RL': 25, 'GNN-RL (sampled)': 25, 'GNN-RL+ILS': 25, 'LP-LB': 21, 'Exact-ILP': 25}
+[ 18490.8s][INFO ] [147/192] tri      n=105    m=274      (  10.4s) {'Greedy': 28, 'Greedy+ILS': 25, 'GNN-RL': 25, 'GNN-RL (sampled)': 25, 'GNN-RL+ILS': 25, 'LP-LB': 21, 'Exact-ILP': 25}
+[ 18621.2s][INFO ] [148/192] tri      n=255    m=702      ( 130.4s) {'Greedy': 61, 'Greedy+ILS': 58, 'GNN-RL': 59, 'GNN-RL (sampled)': 59, 'GNN-RL+ILS': 58, 'LP-LB': 48, 'Exact-ILP': 57}
+[ 18751.7s][INFO ] [149/192] tri      n=255    m=702      ( 130.5s) {'Greedy': 61, 'Greedy+ILS': 59, 'GNN-RL': 59, 'GNN-RL (sampled)': 58, 'GNN-RL+ILS': 58, 'LP-LB': 48, 'Exact-ILP': 56}
+[ 18882.2s][INFO ] [150/192] tri      n=255    m=702      ( 130.4s) {'Greedy': 61, 'Greedy+ILS': 58, 'GNN-RL': 59, 'GNN-RL (sampled)': 59, 'GNN-RL+ILS': 58, 'LP-LB': 48, 'Exact-ILP': 56}
+[ 18892.8s][INFO ] [151/192] tri      n=506    m=1429     (  10.6s) {'Greedy': 120, 'Greedy+ILS': 116, 'GNN-RL': 119, 'GNN-RL (sampled)': 114, 'GNN-RL+ILS': 113, 'LP-LB': 91}
+[ 18903.4s][INFO ] [152/192] tri      n=506    m=1429     (  10.6s) {'Greedy': 120, 'Greedy+ILS': 114, 'GNN-RL': 119, 'GNN-RL (sampled)': 116, 'GNN-RL+ILS': 113, 'LP-LB': 91}
+[ 18914.0s][INFO ] [153/192] tri      n=506    m=1429     (  10.6s) {'Greedy': 120, 'Greedy+ILS': 116, 'GNN-RL': 119, 'GNN-RL (sampled)': 116, 'GNN-RL+ILS': 111, 'LP-LB': 91}
+[ 18925.2s][INFO ] [154/192] tri      n=1023   m=2942     (  11.2s) {'Greedy': 231, 'Greedy+ILS': 231, 'GNN-RL': 232, 'GNN-RL (sampled)': 232, 'GNN-RL+ILS': 229, 'LP-LB': 178}
+[ 18936.5s][INFO ] [155/192] tri      n=1023   m=2942     (  11.2s) {'Greedy': 231, 'Greedy+ILS': 231, 'GNN-RL': 232, 'GNN-RL (sampled)': 232, 'GNN-RL+ILS': 229, 'LP-LB': 178}
+[ 18947.7s][INFO ] [156/192] tri      n=1023   m=2942     (  11.2s) {'Greedy': 231, 'Greedy+ILS': 231, 'GNN-RL': 232, 'GNN-RL (sampled)': 231, 'GNN-RL+ILS': 228, 'LP-LB': 178}
+[ 18961.6s][INFO ] [157/192] tri      n=2525   m=7374     (  14.0s) {'Greedy': 576, 'Greedy+ILS': 566, 'GNN-RL': 570, 'GNN-RL (sampled)': 570, 'GNN-RL+ILS': 568, 'LP-LB': 431}
+[ 18975.6s][INFO ] [158/192] tri      n=2525   m=7374     (  13.9s) {'Greedy': 576, 'Greedy+ILS': 570, 'GNN-RL': 570, 'GNN-RL (sampled)': 570, 'GNN-RL+ILS': 568, 'LP-LB': 431}
+[ 18989.6s][INFO ] [159/192] tri      n=2525   m=7374     (  13.9s) {'Greedy': 576, 'Greedy+ILS': 568, 'GNN-RL': 570, 'GNN-RL (sampled)': 570, 'GNN-RL+ILS': 568, 'LP-LB': 431}
+[ 19013.7s][INFO ] [160/192] tri      n=5040   m=14837    (  24.1s) {'Greedy': 1128, 'Greedy+ILS': 1128, 'GNN-RL': 1145, 'GNN-RL (sampled)': 1145, 'GNN-RL+ILS': 1145, 'LP-LB': 854}
+[ 19038.7s][INFO ] [161/192] tri      n=5040   m=14837    (  25.1s) {'Greedy': 1128, 'Greedy+ILS': 1128, 'GNN-RL': 1149, 'GNN-RL (sampled)': 1142, 'GNN-RL+ILS': 1142, 'LP-LB': 854}
+[ 19063.7s][INFO ] [162/192] tri      n=5040   m=14837    (  24.9s) {'Greedy': 1128, 'Greedy+ILS': 1128, 'GNN-RL': 1147, 'GNN-RL (sampled)': 1146, 'GNN-RL+ILS': 1146, 'LP-LB': 854}
+[ 19108.9s][INFO ] [163/192] tri      n=10050  m=29749    (  45.2s) {'Greedy': 2263, 'Greedy+ILS': 2262, 'GNN-RL': 2311, 'GNN-RL (sampled)': 2307, 'GNN-RL+ILS': 2302, 'LP-LB': 1705}
+[ 19155.0s][INFO ] [164/192] tri      n=10050  m=29749    (  46.1s) {'Greedy': 2263, 'Greedy+ILS': 2261, 'GNN-RL': 2313, 'GNN-RL (sampled)': 2311, 'GNN-RL+ILS': 2311, 'LP-LB': 1705}
+[ 19198.4s][INFO ] [165/192] tri      n=10050  m=29749    (  43.4s) {'Greedy': 2263, 'Greedy+ILS': 2262, 'GNN-RL': 2332, 'GNN-RL (sampled)': 2313, 'GNN-RL+ILS': 2310, 'LP-LB': 1705}
+[ 19884.2s][INFO ] [166/192] tri      n=25043  m=74496    ( 685.8s) {'Greedy': 5616, 'Greedy+ILS': 5613, 'GNN-RL': 5798, 'GNN-RL (sampled)': 5763, 'GNN-RL+ILS': 5763, 'LP-LB': None}
+[ 20567.4s][INFO ] [167/192] tri      n=25043  m=74496    ( 683.2s) {'Greedy': 5616, 'Greedy+ILS': 5616, 'GNN-RL': 5762, 'GNN-RL (sampled)': 5755, 'GNN-RL+ILS': 5755, 'LP-LB': None}
+[ 21247.6s][INFO ] [168/192] tri      n=25043  m=74496    ( 680.1s) {'Greedy': 5616, 'Greedy+ILS': 5615, 'GNN-RL': 5798, 'GNN-RL (sampled)': 5754, 'GNN-RL+ILS': 5754, 'LP-LB': None}
+[ 21258.2s][INFO ] [169/192] hex      n=206    m=289      (  10.6s) {'Greedy': 98, 'Greedy+ILS': 81, 'GNN-RL': 85, 'GNN-RL (sampled)': 82, 'GNN-RL+ILS': 82, 'LP-LB': 77, 'Exact-ILP': 80}
+[ 21268.8s][INFO ] [170/192] hex      n=206    m=289      (  10.6s) {'Greedy': 98, 'Greedy+ILS': 82, 'GNN-RL': 85, 'GNN-RL (sampled)': 83, 'GNN-RL+ILS': 82, 'LP-LB': 77, 'Exact-ILP': 80}
+[ 21279.4s][INFO ] [171/192] hex      n=206    m=289      (  10.6s) {'Greedy': 98, 'Greedy+ILS': 81, 'GNN-RL': 85, 'GNN-RL (sampled)': 83, 'GNN-RL+ILS': 81, 'LP-LB': 77, 'Exact-ILP': 80}
+[ 21290.3s][INFO ] [172/192] hex      n=526    m=756      (  10.8s) {'Greedy': 254, 'Greedy+ILS': 194, 'GNN-RL': 208, 'GNN-RL (sampled)': 190, 'GNN-RL+ILS': 184, 'LP-LB': 183}
+[ 21301.1s][INFO ] [173/192] hex      n=526    m=756      (  10.8s) {'Greedy': 254, 'Greedy+ILS': 184, 'GNN-RL': 208, 'GNN-RL (sampled)': 196, 'GNN-RL+ILS': 184, 'LP-LB': 183}
+[ 21312.0s][INFO ] [174/192] hex      n=526    m=756      (  10.8s) {'Greedy': 254, 'Greedy+ILS': 194, 'GNN-RL': 208, 'GNN-RL (sampled)': 187, 'GNN-RL+ILS': 184, 'LP-LB': 183}
+[ 21323.5s][INFO ] [175/192] hex      n=1018   m=1481     (  11.6s) {'Greedy': 496, 'Greedy+ILS': 372, 'GNN-RL': 386, 'GNN-RL (sampled)': 383, 'GNN-RL+ILS': 370, 'LP-LB': 359}
+[ 21335.1s][INFO ] [176/192] hex      n=1018   m=1481     (  11.5s) {'Greedy': 496, 'Greedy+ILS': 371, 'GNN-RL': 386, 'GNN-RL (sampled)': 381, 'GNN-RL+ILS': 372, 'LP-LB': 359}
+[ 21346.7s][INFO ] [177/192] hex      n=1018   m=1481     (  11.6s) {'Greedy': 496, 'Greedy+ILS': 370, 'GNN-RL': 386, 'GNN-RL (sampled)': 380, 'GNN-RL+ILS': 370, 'LP-LB': 359}
+[ 21360.0s][INFO ] [178/192] hex      n=2022   m=2967     (  13.3s) {'Greedy': 991, 'Greedy+ILS': 724, 'GNN-RL': 743, 'GNN-RL (sampled)': 740, 'GNN-RL+ILS': 729, 'LP-LB': 702}
+[ 21373.1s][INFO ] [179/192] hex      n=2022   m=2967     (  13.2s) {'Greedy': 991, 'Greedy+ILS': 724, 'GNN-RL': 743, 'GNN-RL (sampled)': 738, 'GNN-RL+ILS': 718, 'LP-LB': 702}
+[ 21386.4s][INFO ] [180/192] hex      n=2022   m=2967     (  13.2s) {'Greedy': 991, 'Greedy+ILS': 724, 'GNN-RL': 753, 'GNN-RL (sampled)': 741, 'GNN-RL+ILS': 718, 'LP-LB': 702}
+[ 21405.1s][INFO ] [181/192] hex      n=5038   m=7452     (  18.7s) {'Greedy': 2486, 'Greedy+ILS': 1843, 'GNN-RL': 1836, 'GNN-RL (sampled)': 1828, 'GNN-RL+ILS': 1795, 'LP-LB': 1701}
+[ 21423.6s][INFO ] [182/192] hex      n=5038   m=7452     (  18.5s) {'Greedy': 2486, 'Greedy+ILS': 1866, 'GNN-RL': 1844, 'GNN-RL (sampled)': 1839, 'GNN-RL+ILS': 1740, 'LP-LB': 1701}
+[ 21441.7s][INFO ] [183/192] hex      n=5038   m=7452     (  18.1s) {'Greedy': 2486, 'Greedy+ILS': 1865, 'GNN-RL': 1837, 'GNN-RL (sampled)': 1837, 'GNN-RL+ILS': 1727, 'LP-LB': 1701}
+[ 21471.5s][INFO ] [184/192] hex      n=10096  m=14995    (  29.8s) {'Greedy': 5000, 'Greedy+ILS': 3851, 'GNN-RL': 3816, 'GNN-RL (sampled)': 3712, 'GNN-RL+ILS': 3678, 'LP-LB': 3396}
+[ 21500.5s][INFO ] [185/192] hex      n=10096  m=14995    (  28.9s) {'Greedy': 5000, 'Greedy+ILS': 3859, 'GNN-RL': 3829, 'GNN-RL (sampled)': 3706, 'GNN-RL+ILS': 3645, 'LP-LB': 3396}
+[ 21529.3s][INFO ] [186/192] hex      n=10096  m=14995    (  28.8s) {'Greedy': 5000, 'Greedy+ILS': 3887, 'GNN-RL': 3817, 'GNN-RL (sampled)': 3700, 'GNN-RL+ILS': 3606, 'LP-LB': 3396}
+[ 21582.1s][INFO ] [187/192] hex      n=20158  m=30026    (  52.9s) {'Greedy': 10011, 'Greedy+ILS': 8033, 'GNN-RL': 7745, 'GNN-RL (sampled)': 7444, 'GNN-RL+ILS': 7394, 'LP-LB': 6763}
+[ 21637.5s][INFO ] [188/192] hex      n=20158  m=30026    (  55.3s) {'Greedy': 10011, 'Greedy+ILS': 8053, 'GNN-RL': 7736, 'GNN-RL (sampled)': 7469, 'GNN-RL+ILS': 7409, 'LP-LB': 6763}
+[ 21691.0s][INFO ] [189/192] hex      n=20158  m=30026    (  53.5s) {'Greedy': 10011, 'Greedy+ILS': 8105, 'GNN-RL': 7677, 'GNN-RL (sampled)': 7455, 'GNN-RL+ILS': 7360, 'LP-LB': 6763}
+[ 21754.9s][INFO ] [190/192] hex      n=50170  m=74921    (  63.9s) {'Greedy': 24976, 'Greedy+ILS': 21846, 'GNN-RL': 19308, 'GNN-RL (sampled)': 18279, 'GNN-RL+ILS': 18256}
+[ 21819.7s][INFO ] [191/192] hex      n=50170  m=74921    (  64.8s) {'Greedy': 24976, 'Greedy+ILS': 21971, 'GNN-RL': 19307, 'GNN-RL (sampled)': 18417, 'GNN-RL+ILS': 18398}
+[ 21884.5s][INFO ] [192/192] hex      n=50170  m=74921    (  64.8s) {'Greedy': 24976, 'Greedy+ILS': 21853, 'GNN-RL': 19333, 'GNN-RL (sampled)': 18285, 'GNN-RL+ILS': 18265}
+[ 21884.6s][INFO ] results.csv written (192 instances x 7 methods)
+[ 21884.6s][INFO ] LaTeX tables -> tables.tex
+[ 21884.6s][INFO ] 
+[ 21884.6s][INFO ] ==============================================================================
+[ 21884.6s][INFO ]   SUMMARY
+[ 21884.6s][INFO ] ==============================================================================
+[ 21884.6s][INFO ] LP-LB          vs Greedy : mean ratio 0.8283 | median 0.7857 | W/T/L = 180/1/0
+[ 21884.6s][INFO ] Exact-ILP      vs Greedy : mean ratio 0.9049 | median 0.8929 | W/T/L = 25/2/0
+[ 21884.6s][INFO ] Greedy+ILS     vs Greedy : mean ratio 0.9358 | median 0.9572 | W/T/L = 182/10/0
+[ 21884.6s][INFO ] GNN-RL         vs Greedy : mean ratio 0.9485 | median 0.9532 | W/T/L = 136/8/48
+[ 21884.6s][INFO ] GNN-RL (sampled) vs Greedy : mean ratio 0.9406 | median 0.9498 | W/T/L = 142/7/43
+[ 21884.6s][INFO ] GNN-RL+ILS     vs Greedy : mean ratio 0.9233 | median 0.9416 | W/T/L = 174/2/16
+[ 21884.6s][INFO ] Exact-ILP      vs LP-LB  : mean gap   9.00%  max  19.05%
+[ 21884.6s][INFO ] Greedy         vs LP-LB  : mean gap  22.15%  max  48.03%
+[ 21884.6s][INFO ] Greedy+ILS     vs LP-LB  : mean gap  13.56%  max  32.67%
+[ 21884.6s][INFO ] GNN-RL         vs LP-LB  : mean gap  15.36%  max  36.77%
+[ 21884.6s][INFO ] GNN-RL (sampled) vs LP-LB  : mean gap  14.40%  max  35.66%
+[ 21884.6s][INFO ] GNN-RL+ILS     vs LP-LB  : mean gap  12.22%  max  35.54%
+[ 21884.6s][INFO ] LP-LB          vs Exact  : mean gap  -7.83% | optimal on 8/27 instances
+[ 21884.6s][INFO ] Greedy         vs Exact  : mean gap  10.84% | optimal on 2/27 instances
+[ 21884.6s][INFO ] Greedy+ILS     vs Exact  : mean gap   1.22% | optimal on 17/27 instances
+[ 21884.6s][INFO ] GNN-RL         vs Exact  : mean gap   3.40% | optimal on 8/27 instances
+[ 21884.6s][INFO ] GNN-RL (sampled) vs Exact  : mean gap   1.96% | optimal on 11/27 instances
+[ 21884.6s][INFO ] GNN-RL+ILS     vs Exact  : mean gap   0.76% | optimal on 19/27 instances
+[ 21884.6s][INFO ] 
+[ 21884.6s][INFO ] Paired Wilcoxon signed-rank tests (H1: method < Greedy):
+[ 21884.6s][INFO ]   Exact-ILP      W=       0.0  p=5.829e-06  ***   (n=27)
+[ 21884.7s][INFO ]   Greedy+ILS     W=       0.0  p=6.335e-32  ***   (n=192)
+[ 21884.7s][INFO ]   GNN-RL         W=    4347.5  p=4.343e-09  ***   (n=192)
+[ 21884.7s][INFO ]   GNN-RL (sampled) W=    4133.0  p=4.425e-10  ***   (n=192)
+[ 21884.7s][INFO ]   GNN-RL+ILS     W=    1971.0  p=4.106e-21  ***   (n=192)
+[ 21884.7s][INFO ] 
+[ 21884.7s][INFO ] ==============================================================================
+[ 21884.7s][INFO ]   VERDICT
+[ 21884.7s][INFO ] ==============================================================================
+[ 21884.7s][INFO ]   GNN-RL               0.9485 x greedy   -> BEATS greedy
+[ 21884.7s][INFO ]   GNN-RL (sampled)     0.9406 x greedy   -> BEATS greedy
+[ 21884.7s][INFO ]   GNN-RL+ILS           0.9233 x greedy   -> BEATS greedy
+[ 21884.7s][INFO ] 
+[ 21884.7s][INFO ]   per graph family (GNN-RL / Greedy, lower is better):
+[ 21884.7s][INFO ]     ok   Hexagonal lattice      0.7832
+[ 21884.7s][INFO ]     ok   Erdos-Renyi            0.9308
+[ 21884.7s][INFO ]     ok   Random geometric       0.9375
+[ 21884.7s][INFO ]     ok   Watts-Strogatz         0.9387
+[ 21884.7s][INFO ]     ok   Square grid            0.9840
+[ 21884.7s][INFO ]     ok   Triangular lattice     0.9897
+[ 21884.7s][INFO ]     ok   Powerlaw-cluster       0.9961
+[ 21884.7s][INFO ]     WORSE Barabasi-Albert        1.0282
+[ 21884.7s][INFO ] 
+[ 21884.7s][INFO ]   exact-solver rows: 27
+[ 21884.7s][INFO ] 
+[ 21884.7s][INFO ]   RESULT: usable, but see the WORSE/MISSING lines above
+[ 21891.7s][INFO ] figure -> figures/fig1_solution_size.png
+[ 21892.2s][INFO ] figure -> figures/fig2_relative_quality.png
+[ 21893.1s][INFO ] figure -> figures/fig3_runtime.png
+[ 21893.8s][INFO ] figure -> figures/fig4_lp_gap.png
+[ 21894.8s][INFO ] figure -> figures/fig5_training.png
+[ 21894.8s][INFO ] 
+[ 21894.8s][INFO ] ==============================================================================
+[ 21894.8s][INFO ]   ABLATION: decoding strategy
+[ 21894.8s][INFO ] ==============================================================================
+[ 22054.0s][INFO ]   sequential (k=1)             ratio-to-greedy 0.9536 |    3.87s |    534.8 forward passes
+[ 22054.0s][INFO ]   8 stochastic rollouts        ratio-to-greedy 0.9640 |    3.52s |     68.4 forward passes
+[ 22054.0s][INFO ]   4 stochastic rollouts        ratio-to-greedy 0.9663 |    1.68s |     68.2 forward passes
+[ 22054.0s][INFO ]   conflict-free (adaptive k)   ratio-to-greedy 0.9679 |    0.42s |     62.9 forward passes
+[ 22054.0s][INFO ]   no redundancy pruning        ratio-to-greedy 0.9743 |    0.41s |     62.9 forward passes
+[ 22054.0s][INFO ] 
+[ 22054.0s][INFO ] ==============================================================================
+[ 22054.0s][INFO ]   DONE
+[ 22054.0s][INFO ] ==============================================================================
+[ 22054.0s][INFO ] artifacts in /kaggle/working/out:
+[ 22054.0s][INFO ]   ablation_decoding.csv
+[ 22054.0s][INFO ]   figures
+[ 22054.0s][INFO ]   mtds_gnn.pt
+[ 22054.0s][INFO ]   results.csv
+[ 22054.0s][INFO ]   results_raw.csv
+[ 22054.0s][INFO ]   run.log
+[ 22054.0s][INFO ]   run_meta.json
+[ 22054.0s][INFO ]   table_sizes.csv
+[ 22054.0s][INFO ]   table_times.csv
+[ 22054.0s][INFO ]   tables.tex
