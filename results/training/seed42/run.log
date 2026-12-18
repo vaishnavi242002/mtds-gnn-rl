@@ -1,0 +1,147 @@
+[     0.3s][INFO ] 
+[     0.3s][INFO ] ==============================================================================
+[     0.3s][INFO ]   MTDS-Solve : Minimum Total Dominating Set
+[     0.3s][INFO ] ==============================================================================
+[     0.3s][INFO ] python 3.13.16 | numpy 2.1.3 | scipy ? | torch 2.11.0+cu130
+[     0.3s][INFO ] solvers: CP-SAT=False  HiGHS-MILP=True  CBC=True | networkx=True | pandas=True
+[     0.3s][INFO ] 2 GPU(s): Tesla T4, Tesla T4 | mode=actor_learner | learner=cuda:0 actor=cuda:1
+[     0.3s][INFO ] profile=paper  outdir=/kaggle/working/FINAL_seed42_train
+[     6.3s][INFO ] 
+[     6.3s][INFO ] ==============================================================================
+[     6.3s][INFO ]   TRAINING  (budget 150 min)  |  2 GPU(s): Tesla T4, Tesla T4 | mode=actor_learner | learner=cuda:0 actor=cuda:1
+[     6.3s][INFO ] ==============================================================================
+[     6.3s][INFO ] config: {"hidden": 128, "layers": 4, "lr": 0.0003, "batch_graphs": 24, "learn_batch": 48, "gamma": 1.0, "nstep": 3, "shaping": 1.0, "buffer": 60000, "per_alpha": 0.6, "per_beta0": 0.4, "eps_start": 1.0, "eps_end": 0.05, "eps_frac": 0.55, "tau": 0.01, "grad_clip": 10.0, "updates_per_round": 48, "warmup_transitions": 3000, "minutes": 150.0, "max_rounds": 100000, "n_min": 40, "n_max": 320, "curriculum_frac": 0.6, "families": ["er", "ba", "ws", "rgg", "plc", "grid"], "val_every": 25, "val_graphs": 16, "val_n": 150, "seed": 42, "multi_gpu": "actor_learner", "dropout": 0.0}
+[     6.3s][INFO ] network: 4 MP layers, hidden 128, 858,242 parameters
+[    35.0s][INFO ] round    25 | eps 0.995 | loss 0.01969 | Q +0.238 | buffer   8858 | val |D|/|D_greedy| 1.0843 (|D|=66.2)  <-- best
+[    71.1s][INFO ] round    50 | eps 0.988 | loss 0.00961 | Q +0.248 | buffer  17806 | val |D|/|D_greedy| 1.0526 (|D|=65.4)  <-- best
+[   107.3s][INFO ] round    75 | eps 0.981 | loss 0.00278 | Q +0.239 | buffer  26929 | val |D|/|D_greedy| 0.9944 (|D|=62.8)  <-- best
+[   143.5s][INFO ] round   100 | eps 0.974 | loss 0.00262 | Q +0.261 | buffer  35989 | val |D|/|D_greedy| 0.9877 (|D|=62.1)  <-- best
+[   180.0s][INFO ] round   125 | eps 0.967 | loss 0.00226 | Q +0.226 | buffer  45398 | val |D|/|D_greedy| 0.9930 (|D|=62.6)
+[   216.0s][INFO ] round   150 | eps 0.960 | loss 0.00234 | Q +0.228 | buffer  54844 | val |D|/|D_greedy| 0.9793 (|D|=61.8)  <-- best
+[   252.4s][INFO ] round   175 | eps 0.953 | loss 0.00214 | Q +0.246 | buffer  60000 | val |D|/|D_greedy| 1.0029 (|D|=63.4)
+[   289.2s][INFO ] round   200 | eps 0.946 | loss 0.00173 | Q +0.251 | buffer  60000 | val |D|/|D_greedy| 0.9940 (|D|=62.8)
+[   326.2s][INFO ] round   225 | eps 0.939 | loss 0.00169 | Q +0.233 | buffer  60000 | val |D|/|D_greedy| 0.9839 (|D|=62.2)
+[   363.1s][INFO ] round   250 | eps 0.932 | loss 0.00160 | Q +0.176 | buffer  60000 | val |D|/|D_greedy| 0.9833 (|D|=62.8)
+[   400.3s][INFO ] round   275 | eps 0.925 | loss 0.00153 | Q +0.226 | buffer  60000 | val |D|/|D_greedy| 0.9741 (|D|=61.9)  <-- best
+[   437.7s][INFO ] round   300 | eps 0.918 | loss 0.00143 | Q +0.279 | buffer  60000 | val |D|/|D_greedy| 0.9998 (|D|=62.8)
+[   475.3s][INFO ] round   325 | eps 0.911 | loss 0.00140 | Q +0.201 | buffer  60000 | val |D|/|D_greedy| 0.9693 (|D|=61.5)  <-- best
+[   513.2s][INFO ] round   350 | eps 0.903 | loss 0.00132 | Q +0.241 | buffer  60000 | val |D|/|D_greedy| 1.0108 (|D|=63.1)
+[   551.4s][INFO ] round   375 | eps 0.896 | loss 0.00121 | Q +0.198 | buffer  60000 | val |D|/|D_greedy| 0.9728 (|D|=62.2)
+[   589.8s][INFO ] round   400 | eps 0.889 | loss 0.00118 | Q +0.184 | buffer  60000 | val |D|/|D_greedy| 0.9661 (|D|=62.0)  <-- best
+[   628.5s][INFO ] round   425 | eps 0.881 | loss 0.00114 | Q +0.299 | buffer  60000 | val |D|/|D_greedy| 1.0100 (|D|=62.9)
+[   667.9s][INFO ] round   450 | eps 0.874 | loss 0.00110 | Q +0.245 | buffer  60000 | val |D|/|D_greedy| 0.9761 (|D|=62.0)
+[   707.0s][INFO ] round   475 | eps 0.866 | loss 0.00110 | Q +0.241 | buffer  60000 | val |D|/|D_greedy| 0.9605 (|D|=60.9)  <-- best
+[   746.7s][INFO ] round   500 | eps 0.859 | loss 0.00104 | Q +0.318 | buffer  60000 | val |D|/|D_greedy| 0.9836 (|D|=62.6)
+[   786.6s][INFO ] round   525 | eps 0.851 | loss 0.00099 | Q +0.238 | buffer  60000 | val |D|/|D_greedy| 0.9662 (|D|=61.5)
+[   826.8s][INFO ] round   550 | eps 0.843 | loss 0.00098 | Q +0.274 | buffer  60000 | val |D|/|D_greedy| 0.9837 (|D|=63.1)
+[   867.0s][INFO ] round   575 | eps 0.835 | loss 0.00094 | Q +0.225 | buffer  60000 | val |D|/|D_greedy| 0.9675 (|D|=61.6)
+[   907.6s][INFO ] round   600 | eps 0.828 | loss 0.00089 | Q +0.274 | buffer  60000 | val |D|/|D_greedy| 0.9707 (|D|=62.0)
+[   948.7s][INFO ] round   625 | eps 0.820 | loss 0.00083 | Q +0.286 | buffer  60000 | val |D|/|D_greedy| 0.9724 (|D|=62.2)
+[   989.8s][INFO ] round   650 | eps 0.812 | loss 0.00082 | Q +0.249 | buffer  60000 | val |D|/|D_greedy| 0.9690 (|D|=61.6)
+[  1031.9s][INFO ] round   675 | eps 0.804 | loss 0.00080 | Q +0.273 | buffer  60000 | val |D|/|D_greedy| 0.9798 (|D|=62.4)
+[  1075.5s][INFO ] round   700 | eps 0.795 | loss 0.00075 | Q +0.273 | buffer  60000 | val |D|/|D_greedy| 0.9685 (|D|=61.4)
+[  1119.9s][INFO ] round   725 | eps 0.787 | loss 0.00072 | Q +0.238 | buffer  60000 | val |D|/|D_greedy| 0.9766 (|D|=61.7)
+[  1165.0s][INFO ] round   750 | eps 0.778 | loss 0.00068 | Q +0.297 | buffer  60000 | val |D|/|D_greedy| 0.9862 (|D|=62.1)
+[  1210.0s][INFO ] round   775 | eps 0.770 | loss 0.00066 | Q +0.276 | buffer  60000 | val |D|/|D_greedy| 0.9775 (|D|=61.8)
+[  1254.2s][INFO ] round   800 | eps 0.761 | loss 0.00065 | Q +0.242 | buffer  60000 | val |D|/|D_greedy| 0.9567 (|D|=60.5)  <-- best
+[  1299.3s][INFO ] round   825 | eps 0.752 | loss 0.00062 | Q +0.274 | buffer  60000 | val |D|/|D_greedy| 0.9756 (|D|=61.6)
+[  1344.5s][INFO ] round   850 | eps 0.744 | loss 0.00059 | Q +0.238 | buffer  60000 | val |D|/|D_greedy| 0.9731 (|D|=61.4)
+[  1390.4s][INFO ] round   875 | eps 0.735 | loss 0.00056 | Q +0.236 | buffer  60000 | val |D|/|D_greedy| 0.9772 (|D|=62.2)
+[  1436.9s][INFO ] round   900 | eps 0.726 | loss 0.00055 | Q +0.260 | buffer  60000 | val |D|/|D_greedy| 0.9763 (|D|=61.5)
+[  1483.8s][INFO ] round   925 | eps 0.717 | loss 0.00052 | Q +0.222 | buffer  60000 | val |D|/|D_greedy| 0.9589 (|D|=60.3)
+[  1531.2s][INFO ] round   950 | eps 0.708 | loss 0.00051 | Q +0.260 | buffer  60000 | val |D|/|D_greedy| 0.9837 (|D|=62.1)
+[  1579.5s][INFO ] round   975 | eps 0.699 | loss 0.00049 | Q +0.251 | buffer  60000 | val |D|/|D_greedy| 0.9808 (|D|=61.6)
+[  1628.0s][INFO ] round  1000 | eps 0.689 | loss 0.00047 | Q +0.352 | buffer  60000 | val |D|/|D_greedy| 0.9579 (|D|=60.8)
+[  1677.6s][INFO ] round  1025 | eps 0.680 | loss 0.00046 | Q +0.273 | buffer  60000 | val |D|/|D_greedy| 0.9858 (|D|=62.2)
+[  1727.6s][INFO ] round  1050 | eps 0.670 | loss 0.00043 | Q +0.292 | buffer  60000 | val |D|/|D_greedy| 0.9867 (|D|=62.8)
+[  1778.6s][INFO ] round  1075 | eps 0.661 | loss 0.00042 | Q +0.353 | buffer  60000 | val |D|/|D_greedy| 0.9785 (|D|=61.8)
+[  1830.9s][INFO ] round  1100 | eps 0.651 | loss 0.00041 | Q +0.245 | buffer  60000 | val |D|/|D_greedy| 0.9956 (|D|=62.1)
+[  1883.2s][INFO ] round  1125 | eps 0.640 | loss 0.00039 | Q +0.204 | buffer  60000 | val |D|/|D_greedy| 0.9701 (|D|=62.0)
+[  1937.2s][INFO ] round  1150 | eps 0.630 | loss 0.00037 | Q +0.278 | buffer  60000 | val |D|/|D_greedy| 0.9683 (|D|=61.2)
+[  1992.8s][INFO ] round  1175 | eps 0.619 | loss 0.00035 | Q +0.277 | buffer  60000 | val |D|/|D_greedy| 0.9668 (|D|=61.5)
+[  2049.1s][INFO ] round  1200 | eps 0.609 | loss 0.00034 | Q +0.246 | buffer  60000 | val |D|/|D_greedy| 0.9774 (|D|=61.8)
+[  2106.1s][INFO ] round  1225 | eps 0.598 | loss 0.00033 | Q +0.287 | buffer  60000 | val |D|/|D_greedy| 0.9588 (|D|=60.7)
+[  2163.8s][INFO ] round  1250 | eps 0.587 | loss 0.00031 | Q +0.358 | buffer  60000 | val |D|/|D_greedy| 0.9756 (|D|=62.0)
+[  2222.6s][INFO ] round  1275 | eps 0.575 | loss 0.00029 | Q +0.290 | buffer  60000 | val |D|/|D_greedy| 0.9875 (|D|=61.9)
+[  2282.1s][INFO ] round  1300 | eps 0.564 | loss 0.00028 | Q +0.210 | buffer  60000 | val |D|/|D_greedy| 0.9670 (|D|=61.1)
+[  2343.5s][INFO ] round  1325 | eps 0.552 | loss 0.00027 | Q +0.248 | buffer  60000 | val |D|/|D_greedy| 0.9605 (|D|=60.5)
+[  2405.1s][INFO ] round  1350 | eps 0.540 | loss 0.00026 | Q +0.218 | buffer  60000 | val |D|/|D_greedy| 0.9584 (|D|=60.6)
+[  2467.0s][INFO ] round  1375 | eps 0.528 | loss 0.00024 | Q +0.261 | buffer  60000 | val |D|/|D_greedy| 0.9654 (|D|=60.9)
+[  2530.6s][INFO ] round  1400 | eps 0.516 | loss 0.00023 | Q +0.290 | buffer  60000 | val |D|/|D_greedy| 0.9630 (|D|=61.1)
+[  2594.4s][INFO ] round  1425 | eps 0.504 | loss 0.00023 | Q +0.302 | buffer  60000 | val |D|/|D_greedy| 0.9782 (|D|=62.5)
+[  2660.0s][INFO ] round  1450 | eps 0.492 | loss 0.00022 | Q +0.277 | buffer  60000 | val |D|/|D_greedy| 0.9684 (|D|=61.6)
+[  2726.2s][INFO ] round  1475 | eps 0.479 | loss 0.00021 | Q +0.294 | buffer  60000 | val |D|/|D_greedy| 0.9903 (|D|=62.6)
+[  2793.4s][INFO ] round  1500 | eps 0.466 | loss 0.00020 | Q +0.279 | buffer  60000 | val |D|/|D_greedy| 0.9551 (|D|=61.1)  <-- best
+[  2863.0s][INFO ] round  1525 | eps 0.453 | loss 0.00018 | Q +0.258 | buffer  60000 | val |D|/|D_greedy| 0.9710 (|D|=61.6)
+[  2932.6s][INFO ] round  1550 | eps 0.439 | loss 0.00018 | Q +0.300 | buffer  60000 | val |D|/|D_greedy| 0.9739 (|D|=62.0)
+[  3003.8s][INFO ] round  1575 | eps 0.426 | loss 0.00017 | Q +0.281 | buffer  60000 | val |D|/|D_greedy| 0.9596 (|D|=60.9)
+[  3076.4s][INFO ] round  1600 | eps 0.412 | loss 0.00016 | Q +0.281 | buffer  60000 | val |D|/|D_greedy| 0.9632 (|D|=61.4)
+[  3149.0s][INFO ] round  1625 | eps 0.398 | loss 0.00015 | Q +0.245 | buffer  60000 | val |D|/|D_greedy| 0.9653 (|D|=60.6)
+[  3223.1s][INFO ] round  1650 | eps 0.384 | loss 0.00015 | Q +0.242 | buffer  60000 | val |D|/|D_greedy| 0.9567 (|D|=60.6)
+[  3298.8s][INFO ] round  1675 | eps 0.369 | loss 0.00014 | Q +0.225 | buffer  60000 | val |D|/|D_greedy| 0.9594 (|D|=61.4)
+[  3375.0s][INFO ] round  1700 | eps 0.354 | loss 0.00013 | Q +0.297 | buffer  60000 | val |D|/|D_greedy| 0.9692 (|D|=61.6)
+[  3452.4s][INFO ] round  1725 | eps 0.340 | loss 0.00013 | Q +0.238 | buffer  60000 | val |D|/|D_greedy| 0.9774 (|D|=61.4)
+[  3532.0s][INFO ] round  1750 | eps 0.324 | loss 0.00012 | Q +0.286 | buffer  60000 | val |D|/|D_greedy| 0.9713 (|D|=61.7)
+[  3611.1s][INFO ] round  1775 | eps 0.309 | loss 0.00011 | Q +0.267 | buffer  60000 | val |D|/|D_greedy| 0.9629 (|D|=60.6)
+[  3694.0s][INFO ] round  1800 | eps 0.293 | loss 0.00011 | Q +0.309 | buffer  60000 | val |D|/|D_greedy| 0.9825 (|D|=62.2)
+[  3777.5s][INFO ] round  1825 | eps 0.277 | loss 0.00010 | Q +0.275 | buffer  60000 | val |D|/|D_greedy| 0.9756 (|D|=62.1)
+[  3860.7s][INFO ] round  1850 | eps 0.261 | loss 0.00010 | Q +0.233 | buffer  60000 | val |D|/|D_greedy| 0.9548 (|D|=60.5)  <-- best
+[  3946.1s][INFO ] round  1875 | eps 0.245 | loss 0.00009 | Q +0.308 | buffer  60000 | val |D|/|D_greedy| 0.9605 (|D|=60.6)
+[  4032.4s][INFO ] round  1900 | eps 0.228 | loss 0.00009 | Q +0.358 | buffer  60000 | val |D|/|D_greedy| 0.9660 (|D|=61.3)
+[  4120.1s][INFO ] round  1925 | eps 0.211 | loss 0.00008 | Q +0.295 | buffer  60000 | val |D|/|D_greedy| 0.9598 (|D|=60.8)
+[  4208.1s][INFO ] round  1950 | eps 0.195 | loss 0.00008 | Q +0.321 | buffer  60000 | val |D|/|D_greedy| 0.9616 (|D|=61.3)
+[  4298.2s][INFO ] round  1975 | eps 0.177 | loss 0.00007 | Q +0.339 | buffer  60000 | val |D|/|D_greedy| 0.9550 (|D|=60.6)
+[  4390.8s][INFO ] round  2000 | eps 0.160 | loss 0.00007 | Q +0.287 | buffer  60000 | val |D|/|D_greedy| 0.9650 (|D|=61.2)
+[  4484.3s][INFO ] round  2025 | eps 0.142 | loss 0.00006 | Q +0.333 | buffer  60000 | val |D|/|D_greedy| 0.9549 (|D|=60.4)
+[  4579.7s][INFO ] round  2050 | eps 0.123 | loss 0.00006 | Q +0.295 | buffer  60000 | val |D|/|D_greedy| 0.9604 (|D|=60.5)
+[  4675.5s][INFO ] round  2075 | eps 0.105 | loss 0.00005 | Q +0.293 | buffer  60000 | val |D|/|D_greedy| 0.9678 (|D|=61.9)
+[  4772.2s][INFO ] round  2100 | eps 0.086 | loss 0.00005 | Q +0.286 | buffer  60000 | val |D|/|D_greedy| 0.9487 (|D|=60.0)  <-- best
+[  4869.9s][INFO ] round  2125 | eps 0.068 | loss 0.00005 | Q +0.257 | buffer  60000 | val |D|/|D_greedy| 0.9555 (|D|=60.2)
+[  4969.6s][INFO ] round  2150 | eps 0.050 | loss 0.00004 | Q +0.324 | buffer  60000 | val |D|/|D_greedy| 0.9487 (|D|=60.1)
+[  5070.7s][INFO ] round  2175 | eps 0.050 | loss 0.00004 | Q +0.280 | buffer  60000 | val |D|/|D_greedy| 0.9467 (|D|=59.5)  <-- best
+[  5173.4s][INFO ] round  2200 | eps 0.050 | loss 0.00004 | Q +0.324 | buffer  60000 | val |D|/|D_greedy| 0.9418 (|D|=59.9)  <-- best
+[  5278.0s][INFO ] round  2225 | eps 0.050 | loss 0.00003 | Q +0.317 | buffer  60000 | val |D|/|D_greedy| 0.9516 (|D|=60.0)
+[  5385.3s][INFO ] round  2250 | eps 0.050 | loss 0.00003 | Q +0.300 | buffer  60000 | val |D|/|D_greedy| 0.9527 (|D|=59.9)
+[  5495.8s][INFO ] round  2275 | eps 0.050 | loss 0.00003 | Q +0.347 | buffer  60000 | val |D|/|D_greedy| 0.9541 (|D|=60.5)
+[  5604.5s][INFO ] round  2300 | eps 0.050 | loss 0.00003 | Q +0.351 | buffer  60000 | val |D|/|D_greedy| 0.9544 (|D|=60.2)
+[  5713.5s][INFO ] round  2325 | eps 0.050 | loss 0.00003 | Q +0.259 | buffer  60000 | val |D|/|D_greedy| 0.9648 (|D|=61.0)
+[  5823.0s][INFO ] round  2350 | eps 0.050 | loss 0.00003 | Q +0.282 | buffer  60000 | val |D|/|D_greedy| 0.9549 (|D|=60.6)
+[  5933.7s][INFO ] round  2375 | eps 0.050 | loss 0.00003 | Q +0.302 | buffer  60000 | val |D|/|D_greedy| 0.9496 (|D|=60.2)
+[  6043.1s][INFO ] round  2400 | eps 0.050 | loss 0.00003 | Q +0.321 | buffer  60000 | val |D|/|D_greedy| 0.9505 (|D|=60.1)
+[  6151.5s][INFO ] round  2425 | eps 0.050 | loss 0.00003 | Q +0.297 | buffer  60000 | val |D|/|D_greedy| 0.9485 (|D|=59.8)
+[  6262.0s][INFO ] round  2450 | eps 0.050 | loss 0.00003 | Q +0.321 | buffer  60000 | val |D|/|D_greedy| 0.9533 (|D|=60.3)
+[  6372.2s][INFO ] round  2475 | eps 0.050 | loss 0.00003 | Q +0.314 | buffer  60000 | val |D|/|D_greedy| 0.9454 (|D|=59.9)
+[  6482.5s][INFO ] round  2500 | eps 0.050 | loss 0.00003 | Q +0.299 | buffer  60000 | val |D|/|D_greedy| 0.9529 (|D|=60.2)
+[  6591.7s][INFO ] round  2525 | eps 0.050 | loss 0.00003 | Q +0.256 | buffer  60000 | val |D|/|D_greedy| 0.9483 (|D|=60.4)
+[  6700.7s][INFO ] round  2550 | eps 0.050 | loss 0.00003 | Q +0.368 | buffer  60000 | val |D|/|D_greedy| 0.9466 (|D|=59.8)
+[  6811.0s][INFO ] round  2575 | eps 0.050 | loss 0.00003 | Q +0.341 | buffer  60000 | val |D|/|D_greedy| 0.9527 (|D|=60.4)
+[  6920.6s][INFO ] round  2600 | eps 0.050 | loss 0.00003 | Q +0.337 | buffer  60000 | val |D|/|D_greedy| 0.9518 (|D|=60.3)
+[  7032.8s][INFO ] round  2625 | eps 0.050 | loss 0.00002 | Q +0.312 | buffer  60000 | val |D|/|D_greedy| 0.9593 (|D|=61.0)
+[  7145.3s][INFO ] round  2650 | eps 0.050 | loss 0.00002 | Q +0.318 | buffer  60000 | val |D|/|D_greedy| 0.9507 (|D|=60.3)
+[  7256.5s][INFO ] round  2675 | eps 0.050 | loss 0.00003 | Q +0.386 | buffer  60000 | val |D|/|D_greedy| 0.9559 (|D|=60.7)
+[  7366.9s][INFO ] round  2700 | eps 0.050 | loss 0.00003 | Q +0.353 | buffer  60000 | val |D|/|D_greedy| 0.9500 (|D|=60.1)
+[  7476.1s][INFO ] round  2725 | eps 0.050 | loss 0.00003 | Q +0.315 | buffer  60000 | val |D|/|D_greedy| 0.9509 (|D|=60.2)
+[  7585.8s][INFO ] round  2750 | eps 0.050 | loss 0.00003 | Q +0.251 | buffer  60000 | val |D|/|D_greedy| 0.9568 (|D|=60.2)
+[  7693.9s][INFO ] round  2775 | eps 0.050 | loss 0.00003 | Q +0.259 | buffer  60000 | val |D|/|D_greedy| 0.9476 (|D|=60.0)
+[  7802.6s][INFO ] round  2800 | eps 0.050 | loss 0.00003 | Q +0.324 | buffer  60000 | val |D|/|D_greedy| 0.9481 (|D|=60.2)
+[  7913.0s][INFO ] round  2825 | eps 0.050 | loss 0.00002 | Q +0.282 | buffer  60000 | val |D|/|D_greedy| 0.9518 (|D|=60.3)
+[  8021.5s][INFO ] round  2850 | eps 0.050 | loss 0.00002 | Q +0.323 | buffer  60000 | val |D|/|D_greedy| 0.9519 (|D|=60.2)
+[  8131.8s][INFO ] round  2875 | eps 0.050 | loss 0.00002 | Q +0.299 | buffer  60000 | val |D|/|D_greedy| 0.9522 (|D|=60.1)
+[  8242.1s][INFO ] round  2900 | eps 0.050 | loss 0.00002 | Q +0.291 | buffer  60000 | val |D|/|D_greedy| 0.9560 (|D|=60.4)
+[  8353.7s][INFO ] round  2925 | eps 0.050 | loss 0.00002 | Q +0.283 | buffer  60000 | val |D|/|D_greedy| 0.9593 (|D|=60.2)
+[  8465.3s][INFO ] round  2950 | eps 0.050 | loss 0.00002 | Q +0.316 | buffer  60000 | val |D|/|D_greedy| 0.9572 (|D|=60.1)
+[  8576.5s][INFO ] round  2975 | eps 0.050 | loss 0.00002 | Q +0.340 | buffer  60000 | val |D|/|D_greedy| 0.9539 (|D|=60.2)
+[  8685.4s][INFO ] round  3000 | eps 0.050 | loss 0.00002 | Q +0.339 | buffer  60000 | val |D|/|D_greedy| 0.9569 (|D|=60.7)
+[  8794.6s][INFO ] round  3025 | eps 0.050 | loss 0.00002 | Q +0.356 | buffer  60000 | val |D|/|D_greedy| 0.9529 (|D|=60.9)
+[  8902.3s][INFO ] round  3050 | eps 0.050 | loss 0.00002 | Q +0.318 | buffer  60000 | val |D|/|D_greedy| 0.9423 (|D|=60.1)
+[  9009.9s][INFO ] round  3075 | eps 0.050 | loss 0.00002 | Q +0.336 | buffer  60000 | val |D|/|D_greedy| 0.9581 (|D|=60.4)
+[  9009.9s][INFO ] training finished: 3075 rounds, 147216 gradient steps, 1,956,584 transitions, best val ratio 0.9418
+[  9009.9s][INFO ] checkpoint written -> /kaggle/working/FINAL_seed42_train/mtds_gnn.pt
+[  9009.9s][INFO ] 
+[  9009.9s][INFO ] ==============================================================================
+[  9009.9s][INFO ]   DONE
+[  9009.9s][INFO ] ==============================================================================
+[  9009.9s][INFO ] artifacts in /kaggle/working/FINAL_seed42_train:
+[  9009.9s][INFO ]   mtds_gnn.pt
+[  9009.9s][INFO ]   run.log
+[  9009.9s][INFO ]   run_meta.json
