@@ -1,7 +1,7 @@
 # MTDS-GNN-RL: Minimum Total Dominating Set with Exact, Greedy and GNN + Reinforcement Learning Methods
 
 This repository contains the code, trained models, raw results and analysis scripts for the paper
-
+**GitHub Repository:** https://github.com/vaishnavi242002/mtds-gnn-rl
 > **Learning to solve the minimum total dominating set problem with GNN and reinforcement learning: a comparison with exact and greedy methods**
 > Vaishnavi, Vikash Tripathi, Mirza Galib
 > School of Mathematical and Statistical Sciences, Indian Institute of Technology Mandi, India
