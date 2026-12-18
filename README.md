@@ -6,8 +6,7 @@ This repository contains the code, trained models, raw results and analysis scri
 > Vaishnavi, Vikash Tripathi, Mirza Galib
 > School of Mathematical and Statistical Sciences, Indian Institute of Technology Mandi, India
 
-
-A **total dominating set** (TDS) of a graph $G=(V,E)$ is a set $D \subseteq V$ such that every vertex, including every vertex of $D$, has a neighbour in $D$. The **minimum total dominating set (MTDS)** problem asks for the smallest such set and is NP-hard.
+A total dominating set (TDS) of a graph $G=(V,E)$ is a set $D \subseteq V$ such that every vertex, including every vertex of $D$, has a neighbour in $D$. The minimum total dominating set (MTDS) problem asks for the smallest such set and is NP-hard.
 
 We compare three approaches on a common benchmark of eight graph families with 105 to 50,170 vertices:
 
@@ -41,8 +40,17 @@ mtds-gnn-rl/
 │   ├── seed123.pt              #   independent policy (seed 123) — 0.9409
 │   └── seed0_no_shaping.pt     #   reward-shaping ablation (λ = 0) — 0.9445
 ├── results/                    # raw outputs of every run reported in the paper (see below)
-├── analysis/                   # pure-Python scripts that recompute every number, table and figure in the paper
-│   └── run_all.sh
+analysis/
+├── ablation_decoding.py
+├── analyse.py
+├── equaltime.py
+├── large.py
+├── large_equaltime.py
+├── multiseed.py
+├── multiseed_tables.py
+├── paper_figures.py
+├── paper_tables.py
+└── run_all.sh
 ├── scripts/
 │   └── reproduce_experiments.sh  # the exact commands of all experiments
 ├── requirements.txt
@@ -147,13 +155,11 @@ Statistics are computed over **distinct graphs**: lattices do not depend on the 
 
 ## Citation
 
-If you use this code, please cite the paper (see [`CITATION.cff`](CITATION.cff)):
+If you use this code, please cite the research paper:
 
-```bibtex
 @inproceedings{vaishnavi_mtds_gnn_rl,
-  title     = {Learning to solve the minimum total dominating set problem with {GNN} and reinforcement learning: a comparison with exact and greedy methods},
-  author    = {Vaishnavi and Tripathi, Vikash and Galib, Mirza},
- 
+  title  = {Learning to solve the minimum total dominating set problem with {GNN} and reinforcement learning: a comparison with exact and greedy methods},
+  author = {Vaishnavi and Tripathi, Vikash and Galib, Mirza}
 }
 ```
 
