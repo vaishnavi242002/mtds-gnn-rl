@@ -39,7 +39,24 @@ mtds-gnn-rl/
 │   ├── seed42.pt               #   independent policy (seed 42)  — 0.9418
 │   ├── seed123.pt              #   independent policy (seed 123) — 0.9409
 │   └── seed0_no_shaping.pt     #   reward-shaping ablation (λ = 0) — 0.9445
-├── results/                    # raw outputs of every run reported in the paper (see below)
+
+├── results/                         # Experimental results and raw outputs
+│   ├── main_seed0/                  # Main benchmark results using training seed 0
+│   ├── main_seed42/                 # Main benchmark results using training seed 42
+│   ├── main_seed123/                # Main benchmark results using training seed 123
+│   ├── main_seed0_no_shaping/       # Main benchmark without reward shaping
+│   ├── main_seed42_retrain/         # Repeated training and evaluation with seed 42
+│   ├── large_seed0/                 # Large-graph benchmark (10k–50k vertices)
+│   ├── large_equaltime_10k/         # Large-graph equal-time experiment (10k)
+│   ├── large_equaltime_20k/         # Large-graph equal-time experiment (20k)
+│   ├── large_equaltime_50k/         # Large-graph equal-time experiment (50k)
+│   └── training/                    # Training logs and related experiment outputs
+│       ├── seed0/
+│       ├── seed42/
+│       ├── seed123/
+│       ├── seed0_no_shaping/
+│       └── seed42_retrain/
+                    # raw outputs of every run reported in the paper (see below)
 analysis/
 ├── ablation_decoding.py
 ├── analyse.py
@@ -161,7 +178,7 @@ If you use this code, please cite the research paper:
   title  = {Learning to solve the minimum total dominating set problem with {GNN} and reinforcement learning: a comparison with exact and greedy methods},
   author = {Vaishnavi and Tripathi, Vikash and Galib, Mirza}
 }
-```
+```bibtex
 
 ## License
 
