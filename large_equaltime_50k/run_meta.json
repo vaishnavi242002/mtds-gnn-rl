@@ -1,0 +1,43 @@
+{
+  "profile": "paper",
+  "devices": "2 GPU(s): Tesla T4, Tesla T4 | mode=actor_learner | learner=cuda:0 actor=cuda:1",
+  "bench": {
+    "families": [
+      "er",
+      "ba",
+      "ws",
+      "rgg",
+      "plc",
+      "grid",
+      "tri",
+      "hex"
+    ],
+    "sizes": [
+      50000
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "exact_max_n": 400,
+    "exact_time": 120.0,
+    "lp_max_n": 50000,
+    "lp_time": 600.0,
+    "ls_seconds": 120.0,
+    "gnn_rollouts": 1,
+    "gnn_temperature": 0.15,
+    "decode_batch": 0,
+    "run_ls": true,
+    "run_exact": false,
+    "run_lp": false,
+    "warm_start_exact": true,
+    "threads": 4
+  },
+  "solvers": {
+    "cpsat": false,
+    "highs": true,
+    "cbc": true
+  },
+  "elapsed_seconds": 6133.467040061951
+}

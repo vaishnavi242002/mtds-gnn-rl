@@ -1,0 +1,41 @@
+\begin{table}[t]
+\centering
+\caption{Minimum total dominating set: mean cardinality $|D|$ (lower is better) over independent instances. \textbf{Bold} marks the best heuristic per row; \textsc{LP-LB} is a certified lower bound on $\gamma_t(G)$.}
+\label{tab:main}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Family & $n$ & Greedy & Greedy+ILS & GNN-RL & GNN-RL+ILS \\
+\midrule
+Barabasi-Albert & 20000 & 2224.3 & \textbf{2126.7} & 2373.0 & 2129.7 \\
+Erdos-Renyi & 20000 & 3547.0 & 3396.0 & 3338.0 & \textbf{3328.0} \\
+Square grid & 20000 & 5178.0 & \textbf{5172.0} & 5299.0 & 5289.0 \\
+Hexagonal lattice & 20000 & 10011.0 & 7188.7 & 7711.0 & \textbf{7163.0} \\
+Powerlaw-cluster & 20000 & 2669.3 & 2582.7 & 2694.0 & \textbf{2579.3} \\
+Random geometric & 20000 & 3722.3 & 3561.3 & 3505.3 & \textbf{3500.7} \\
+Triangular lattice & 20000 & 2263.0 & \textbf{2261.3} & 2319.7 & 2300.7 \\
+Watts-Strogatz & 20000 & 4373.7 & 4227.3 & 4154.7 & \textbf{4152.7} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Wall-clock runtime in seconds (mean).}
+\label{tab:time}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Family & $n$ & Greedy & Greedy+ILS & GNN-RL & GNN-RL+ILS \\
+\midrule
+Barabasi-Albert & 20000 & 0.130 & 75.151 & 4.352 & 79.365 \\
+Erdos-Renyi & 20000 & 0.216 & 75.254 & 5.986 & 81.035 \\
+Square grid & 20000 & 0.289 & 75.346 & 3.593 & 78.655 \\
+Hexagonal lattice & 20000 & 0.573 & 75.618 & 3.416 & 78.467 \\
+Powerlaw-cluster & 20000 & 0.156 & 75.192 & 4.470 & 79.494 \\
+Random geometric & 20000 & 0.217 & 75.242 & 2.597 & 77.619 \\
+Triangular lattice & 20000 & 0.106 & 75.140 & 2.185 & 77.222 \\
+Watts-Strogatz & 20000 & 0.247 & 75.278 & 5.092 & 80.109 \\
+\bottomrule
+\end{tabular}
+\end{table}
