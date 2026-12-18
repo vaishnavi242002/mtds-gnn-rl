@@ -5,7 +5,7 @@ This repository contains the code, trained models, raw results and analysis scri
 > **Learning to solve the minimum total dominating set problem with GNN and reinforcement learning: a comparison with exact and greedy methods**
 > Vaishnavi, Vikash Tripathi, Mirza Galib
 > School of Mathematical and Statistical Sciences, Indian Institute of Technology Mandi, India
-> *[Venue and year to be added]*
+
 
 A **total dominating set** (TDS) of a graph $G=(V,E)$ is a set $D \subseteq V$ such that every vertex, including every vertex of $D$, has a neighbour in $D$. The **minimum total dominating set (MTDS)** problem asks for the smallest such set and is NP-hard.
 
