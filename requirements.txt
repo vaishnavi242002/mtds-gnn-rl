@@ -1,0 +1,14 @@
+# Core (required)
+numpy>=1.24
+scipy>=1.9          # HiGHS LP/MILP via scipy.optimize.milp / linprog
+torch>=2.1          # GNN training and inference (CUDA recommended)
+networkx>=3.0       # lattice generators and graph I/O
+
+# Optional (used automatically if installed)
+pandas>=2.0         # summary tables (results.csv, tables.tex)
+matplotlib>=3.7     # figures written to <outdir>/figures
+# ortools>=9.8      # OR-Tools CP-SAT exact solver (preferred over HiGHS if present)
+# pulp>=2.7         # CBC fallback for the exact solver
+
+# Versions used in the paper (Kaggle, 2 x Tesla T4):
+#   Python 3.13, NumPy 2.1, PyTorch 2.11 (seed-0 training: Python 3.12, NumPy 2.0.2, PyTorch 2.10)
