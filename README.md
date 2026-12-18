@@ -55,7 +55,7 @@ mtds-gnn-rl/
 Python ≥ 3.10 is required. A CUDA GPU is needed for training (we used 2 × NVIDIA Tesla T4 on Kaggle). Evaluation also runs on a CPU, but it is slower.
 
 ```bash
-git clone https://github.com/<USERNAME>/mtds-gnn-rl.git
+git clone https://github.com/vaishnavi242002/mtds-gnn-rl.git
 cd mtds-gnn-rl
 pip install -r requirements.txt
 ```
@@ -153,8 +153,7 @@ If you use this code, please cite the paper (see [`CITATION.cff`](CITATION.cff))
 @inproceedings{vaishnavi_mtds_gnn_rl,
   title     = {Learning to solve the minimum total dominating set problem with {GNN} and reinforcement learning: a comparison with exact and greedy methods},
   author    = {Vaishnavi and Tripathi, Vikash and Galib, Mirza},
-  booktitle = {[to be added]},
-  year      = {[to be added]}
+ 
 }
 ```
 
